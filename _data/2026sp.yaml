@@ -723,12 +723,11 @@
       \ first social media inspired mobile application in 2020. The app was built\
       \ from scratch by UB Graduate Students (CSE 611) based on early designs and\
       \ a prototype by Look the Part\u2019s founder.\n\nAs of January 2026, in spite\
-      \ of subsequent updates, the application's management platform, Creation Studio,\
-      \ lacked many features desired by its founder, and the platform possessed critical\
-      \ vulnerabilities that jeopardized the security of the application and its data.\
+      \ of subsequent updates, the application's management platform\
+      \ lacked many features desired by its founder.\
       \ Therefore, this semester's Look the Part team aimed to help the application's\
-      \ management interface keep up with its growing user base, addressing key security\
-      \ issues, improving its analysis of user data, streamlining the blog post workflow,\
+      \ management interface keep up with its growing user base, addressing \
+      \ bugs, improving its analysis of user data, streamlining the blog post workflow,\
       \ automating the completion of forms and image watermarking, and enhancing its\
       \ search functionality."
     team:
