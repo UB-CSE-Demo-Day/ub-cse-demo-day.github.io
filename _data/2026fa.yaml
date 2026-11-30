@@ -1,0 +1,794 @@
+- code: A programming competition
+  projects:
+  - description: Starby is your desktop companion from outer space! They came from
+      the stars to give life and whimsy otherwise mundane tasks. Engage with them
+      through chats, games, and customizing with colors and accessories! They can
+      also interact with you and your computer, reacting to your work. Whether you're
+      playing or studying, Starby will light up even the most boring days!
+    team:
+    - email: legrandd@buffalo.edu
+      name: Legrand Davis
+    - email: gavingri@buffalo.edu
+      name: Gavin Griffin
+    - email: jrbudiha@buffalo.edu
+      name: Jeremy Budihardjo
+    - email: ianragoo@buffalo.edu
+      name: Ian Ragoonanan
+    title: Starby
+- code: CSE 302/303/402
+  projects:
+  - description: 'A system''s level database management system that allow you to more
+      effeciently store datalog based catalogs and data. '
+    team:
+    - email: kwu62@buffalo.edu
+      name: Ke Han Wu
+    - email: Vysockis@buffalo.edu
+      name: Daniel Romero
+    - email: nitinsur@buffalo.edu
+      name: Nitin Suresh Kumar
+    title: Draupnir
+  - description: A web-based marketplace that connects customers with local service
+      providers for scheduling, invoicing, and job management. Built to give small
+      businesses the tools of a large enterprise, without the cost or complexity.
+    team:
+    - email: ejcaskie@buffalo.edu
+      name: Ethan Caskie
+    - email: erickche@buffalo.edu
+      name: Erick Cheng
+    - email: ariaorni@buffalo.edu
+      name: Aria Orni
+    - email: jcheng53@buffalo.edu
+      name: Jason Cheng
+    - email: zaung@buffalo.edu
+      name: Zwe Aung
+    title: SVC Central
+  - description: A Choreographic Compiler
+    team:
+    - email: sjcarril@buffalo.edu
+      name: Sam Carrillo
+    - email: seangayg@buffalo.edu
+      name: Sean Gaygen
+    - email: japarke@buffalo.edu
+      name: Jaqueline Parke
+    - email: owencava@buffalo.edu
+      name: Owen Cavanaguh
+    - email: kylefolg@buffalo.edu
+      name: Kyle Folga
+    title: Pirouette
+- code: "CSE 4/546 Reinforcement Learning \u2013 Final Project"
+  projects:
+  - description: A home battery with rooftop solar can save money by storing cheap
+      or free energy and using it when electricity is expensive, but deciding when
+      to charge is a hard sequential decision. I built a battery simulator from real
+      public data (NYISO electricity prices, NREL household demand and solar for Buffalo,
+      summer 2018) and trained reinforcement learning agents to control the battery
+      every hour. On 14 days the agents never saw, my Deep Q-Network (DQN) cut the
+      daily electricity cost by 41% compared with no battery and beat a price-threshold
+      rule, Q-learning and SARSA, reaching 64% of the best possible saving. With a
+      peak-usage penalty, it also cut peak grid use by about half at almost the same
+      cost.
+    team:
+    - email: svaddi3@buffalo.edu
+      name: Sri Lakshmi Vaddi
+    title: Smart Home Battery Energy Management with Deep RL Using Real Electricity
+      Prices
+- code: 'CSE 4/546: Reinforcement Learning'
+  projects:
+  - description: 'Fewer tests, similar outcomes: an AI that learns when to treat and
+      when to check.
+
+
+      When a disease can become resistant to its drug, more treatment isn''t always
+      better, and every test costs time and money. So doctors keep facing two questions:
+      give the drug now, or hold off? Test now, or wait?
+
+
+      We trained a reinforcement learning agent to make both calls. It practises on
+      simulated prostate cancer patients, each modelled on a real patient''s record
+      from a published trial, and it only finds out how a patient is doing when it
+      chooses to pay for a test.
+
+
+      In simulation, it used about 40% fewer tests than a monthly schedule, and patients
+      went about as long before their cancer progressed. That held on patient groups
+      it had never seen. We also applied the same approach to a simulated bacterial
+      infection.
+
+
+      Stop by to try it: our web app replays a trained agent''s decisions for a patient,
+      week by week, next to a standard schedule.
+
+
+      Vaishak Girish Kumar and Sanika Najan, CSE 4/546 Reinforcement Learning. All
+      results are from computer simulation, not from treating patients.'
+    team:
+    - email: vaishakg@buffalo.edu
+      name: Vaishak Girish Kumar
+    - email: snajan@buffalo.edu
+      name: Sanika Vilas Najan
+    title: 'Group 7: Reinforcement Learning for Deciding When to Treat and When to
+      Test in Drug-Resistant Disease'
+- code: 'CSE 420 : Game Design'
+  projects:
+  - description: A 2D/3D(isometric) puzzle game where you solve puzzles using a perspective
+      swap mechanic. You follow Finn a upcoming fisherman, escape from the Axis of
+      Z and try to just lead a life of learning fishing.
+    team:
+    - email: buffalo.edu@buffalo.edu
+      name: magdymoh
+    title: Angler
+  - description: Our project is a car mechanic game called Under the Hood where you
+      are a mechanic trying to balance doing repair jobs and advance through the racing
+      circuit at the same time. This game is created in Unreal Engine.
+    team:
+    - email: daparson@buffalo.edu
+      name: Dylan Parsons
+    - email: rjfiligh@buffalo.edu
+      name: Robert Filighera
+    - email: jabedfor@buffalo.edu
+      name: Joshua Bedford
+    title: Under the Hood
+  - description: "LockedIn is a first-person horror escape game built in Unreal Engine\
+      \ 5. You wake up chained in a stranger\u2019s basement and have three nights\
+      \ to solve your way out of the house while a living doll hunts you room to room."
+    team:
+    - email: ac287@buffalo.edu
+      name: Andrew Charles
+    - email: davidjob@buffalo.edu
+      name: David Job
+    - email: abshafra@buffalo.edu
+      name: Andrew Shafran
+    - email: aronbenc@buffalo.edu
+      name: Aron Bency John
+    title: LockedIn
+  - description: A CSE Professor fighting game in 2D. Professors such as Paul, Eric,
+      Ethan, and Ken Regan are able to be chosen for combat. Each character has their
+      special moves and players are able to choose different maps as the stage to
+      play as well. The game is mutliplayer, with both players choosing their professor
+      and then go against each other.
+    team:
+    - email: yulialop@buffalo.edu
+      name: Yulia Loepz Cornejo
+    - email: mli222@buffalo.edu
+      name: Maggie Li
+    - email: mtan35@buffalo.edu
+      name: Maggie Tan
+    - email: alphonsa@buffalo.edu
+      name: Alphonsa Biju
+    title: After Office Hours
+  - description: 3d space on rails shooter with an unreliable narrator
+    team:
+    - email: tjj23@buffalo.edu
+      name: Tyler Johnson
+    - email: ianhahn@buffalo.edu
+      name: Ian Hahn
+    - email: caw28@buffalo.edu
+      name: Christopher Wilson
+    - email: mmychajl@buffalo.edu
+      name: Matthew Mychajliw
+    title: Full Metal Membrane
+  - description: 'The player takes the role of a knight assigned to escort a valuable
+      cart filled with money
+
+      and supplies to another kingdom. During the journey, the player must keep both
+
+      themselves and the cart alive while traveling through dangerous areas filled
+      with hostile
+
+      monsters.
+
+      During the daytime, the player can explore the surrounding area, chop trees,
+      mine
+
+      rocks, gather materials, repair the cart, and upgrade weapons. These resources
+      must
+
+      be managed carefully because the player has a limited amount of time before
+      night
+
+      begins.
+
+      At night, enemies attack the player and the money cart. The player can fight
+      using
+
+      different weapons or take the risk of fighting enemies at close range. If the
+      player
+
+      becomes overwhelmed, some of the cart''s money can be spent to call for temporary
+
+      assistance or recruit additional support. The goal is to survive each night
+      and safely
+
+      move the cart toward its final destination.'
+    team:
+    - email: hdshinde@buffalo.edu
+      name: Harshvardhan Shinde
+    - email: cbreiss2@buffalo.edu
+      name: Chris Reiss
+    - email: sungukka@buffalo.edu
+      name: Sunguk Kang
+    - email: jkim335@buffalo.edu
+      name: JaeYoung Kim
+    title: Money Cart
+  - description: 'Drunk simulator '
+    team:
+    - email: Jckorogo@buffalo.edu
+      name: Jordan Korogodsky
+    - email: lchowdhu@buffalo.edu
+      name: Labiba Chowdhury
+    - email: dmcarlss@buffalo.edu
+      name: David Carlson
+    - email: deliynah@buffalo.edu
+      name: Deliyna Hoang
+    title: Blackout/JiLDdo
+  - description: "Mirrored is a Single-player Puzzle Platformer video game where you\
+      \ constantly swap between two characters. Each character is in a different room\
+      \ separated by a large glass wall. You will have to cooperate with yourself\
+      \ to influence your mirrored counterpart\u2019s room so that you can escape\
+      \ the Mirrored dimension and return to the real world."
+    team:
+    - email: mcrosene@buffalo.edu
+      name: Maddy Rosenecker
+    - email: rkcole@buffalo.edu
+      name: Ronald Cole III
+    - email: henryyox@buffalo.edu
+      name: Henry Yox
+    - email: yujiezou@buffalo.edu
+      name: Yujie Zou
+    title: Mirrored
+  - description: 'A delivery game
+
+      Game Idea: You are a delivery driver navigating a city full of obstacles to
+      deliver orders hot, intact, and on time. Heavy traffic, sudden rain, and enforcement
+      officers make each route hazardous. High-rating deliveries unlock better routes,
+      higher tips, and gear upgrades.'
+    team:
+    - email: yanchitc@buffalo.edu
+      name: Yan Chit Chan
+    - email: mhadnan@buffalo.edu
+      name: muntashir adnan
+    - email: shahnazj@buffalo.edu
+      name: shahnaz jorna
+    title: 5Star
+  - description: 'Project Description
+
+      Tea Party Secrets is a 3D social deduction game built in Unreal Engine 5 for
+      three to four players. Set in an interactive lounge, players observe character
+      actions and compare their sequences to uncover a secretly assigned prankster.'
+    team:
+    - email: sliu228@buffalo.edu
+      name: Shuning Liu
+    - email: zhenyudo@buffalo.edu
+      name: Zhenyu Dong
+    - email: jjhe@buffalo.edu
+      name: Jonthon He
+    - email: ndberg@buffalo.edu
+      name: Nathaniel Berg
+    title: TeaParty Secrets
+  - description: Don't Get Caught by the Cats is a 3D platformer game made with Unreal
+      Engine where the player controls a robot mouse that must navigate multiple levels
+      in search of keys that will let them escape a house, all while avoiding robotic
+      cats that roam the levels in search of the player. The game features various
+      obstacles, jumping puzzles, and power ups that the player can use to complete
+      each level.
+    team:
+    - email: nikhiliy@buffalo.edu
+      name: Nikhil Iyer
+    - email: jcheng53@buffalo.edu
+      name: Jason Cheng
+    - email: jianhuid@buffalo.edu
+      name: Jianhui Dong
+    - email: erickche@buffalo.edu
+      name: Erick Cheng
+    title: Don't Get Caught by the Cats
+  - description: Casino like game with casino games and powerups
+    team:
+    - email: dlin68@buffalo.edu
+      name: Daniel Lin
+    - email: vliang6@buffalo.edu
+      name: Victor Liang
+    - email: bli55@buffalo.edu
+      name: Brian Li
+    - email: aahn3@buffalo.edu
+      name: Andrew Ahn
+    title: CasinoWare
+  - description: 'Reboot and Rise is a 3D action-adventure game that follows Raze,
+      a University at Buffalo student who gets transported into a mysterious dungeon
+      world. Players fight enemies, defeat bosses, solve puzzles, and explore environments
+      using parkour, grappling, and dynamic combat mechanics.
+
+
+      The game''s signature mechanic, Reboot and Rise, allows players to collect the
+      souls of defeated enemies and summon them as allies. With skill trees, character
+      progression, and strategic combat, players must become stronger to conquer dungeons
+      and find their way back to reality.'
+    team:
+    - email: atshalah@buffalo.edu
+      name: Atshal Ahmed Khan
+    - email: ysharma@buffalo.edu
+      name: Yashvardan Sharma
+    - email: Jallen23@buffalo.edu
+      name: Jake Allen
+    - email: noahschn@buffalo.edu
+      name: Noah
+    title: 'Reboot & Rise '
+- code: 'CSE 442: Software Engineering'
+  projects:
+  - description: If Piazza and UBLearns had a child. It's a way to keep the class
+      connected, whether it's general discussion or specific study groups for general
+      study/projects. Why make a million when2meets to figure out when to study when
+      it's all in one place? This project keeps announcements, deadlines, and communication
+      all in one place.
+    team:
+    - email: basummer@buffalo.edu
+      name: Brendan Summers
+    - email: hollyfic@buffalo.edu
+      name: Holly Fici
+    - email: houston8@buffalo.edu
+      name: Thomas Houston
+    - email: kamilwos@buffalo.edu
+      name: Kamil Woskowiak
+    - email: saehanja@buffalo.edu
+      name: Saehan Jang
+    title: StudySpace
+  - description: Most gym apps only log your workouts. GymRanked adds a social and
+      competitive layer on top. After you create an account, you pick a training goal
+      (strength, fat loss or aerobic fitness) and tell us your experience level and
+      equipment. You choose a workout plan, then run it in an active-workout view.
+      It walks you through one exercise and one set at a time, with weight and rep
+      entry, a rest timer, and a tick on each finished exercise. Your dashboard shows
+      your history, progress and weekly goals. The leaderboard puts you in a weekly
+      competition with people who have the same training-day goal. It resets every
+      Monday, so it rewards consistency, not just who lifts the heaviest. You can
+      also join invite-only buddy groups and send other members encouragement.
+    team:
+    - email: mansurna@buffalo.edu
+      name: Mansur Nafis
+    - email: nswichma@buffalo.edu
+      name: Nicholas Wichman
+    - email: ericpadr@buffalo.edu
+      name: Eric Padron
+    - email: suryamur@buffalo.edu
+      name: Surya Murugesan
+    - email: sdwinken@buffalo.edu
+      name: Samuel Winkens
+    title: GymRank
+  - description: Notely is a study workspace for university students that keeps course
+      notes, class schedules, assignments, and deadlines in one place. Students add
+      their courses, upload a syllabus to pull its classes and deadlines into a week
+      and month planner, take formatted notes for each lecture, and share notes or
+      a whole course schedule with classmates with view or edit access. It's built
+      with React and TypeScript on a PHP and MySQL server, with secure accounts (hashed
+      passwords, recovery codes, rate limits) and automated browser and server tests,
+      and it works on phones, tablets, and laptops.
+    team:
+    - email: acsinchi@buffalo.edu
+      name: Anthony Sinchi
+    - email: okvarney@buffalo.edu
+      name: Oliver Varney
+    - email: gzhang7@buffalo.edu
+      name: Caleb Zhang
+    - email: sungukka@buffalo.edu
+      name: Sunguk Kang
+    - email: erinhasa@buffalo.edu
+      name: Erin Hasani
+    title: Notely (team Noters)
+  - description: To The Moon is a stock tracking app that offers a wide range of tools
+      to monitor the market.
+    team:
+    - email: zjshemen@buffalo.edu
+      name: Zachary Shemendera
+    - email: landerss@buffalo.edu
+      name: Landers Sanchez
+    - email: mmfernan@buffalo.edu
+      name: Michael Fernandez
+    - email: ericoheb@buffalo.edu
+      name: Eric Ohebshalom
+    - email: derekkie@buffalo.edu
+      name: Derek Kiefer
+    title: To The Moon
+  - description: 'FocusPet: study hard, raise a pet. FocusPet makes productivity a
+      game. Set up your subjects and tasks, start a focus timer, and earn coins for
+      every session you finish. If you quit early, you get nothing. Spend your coins
+      on a new pixel pet (a chick, a cat, a bunny and many more) and outfit it with
+      crowns, scarves glasses, etc in your barn, then add friends and show off what
+      you''ve built and race to see who was most focussed each week. Behind the cute
+      art is a full-stack app: a React and Vite frontend and a PHP REST API with secure
+      session-based login, recurring task schedules and real-time notifications.'
+    team:
+    - email: camdenba@buffalo.edu
+      name: name1
+    - email: eifreema@buffalo.edu
+      name: name2
+    - email: kjnie@buffalo.edu
+      name: name3
+    - email: ajgelina@buffalo.edu
+      name: name4
+    - email: jsvolchy@buffalo.edu
+      name: name5
+    - email: dharmikh@buffalo.edu
+      name: name6
+    title: Double || Nothing
+  - description: 'Vitals: take control of your blood pressure. Vitals makes it easy
+      to stay on top of your blood pressure. You can log your systolic, diastolic
+      and pulse readings in seconds, keep track of the medications that help keep
+      your numbers in check, and never miss a doctor''s appointment thanks to a weekly
+      calendar. A health journal lets you note how you''re feeling alongside your
+      readings, and you can invite a family member or caregiver by email so they can
+      keep an eye on things with you. Behind it is a full-stack app with a React,
+      TypeScript and Tailwind frontend and a PHP REST API.'
+    team:
+    - email: ryanpris@buffalo.edu
+      name: name1
+    - email: emmaress@buffalo.edu
+      name: name2
+    - email: ravenbar@buffalo.edu
+      name: name3
+    - email: cdfox2@buffalo.edu
+      name: name4
+    - email: mbkatumb@buffalo.edu
+      name: name5
+    - email: dharmikh@buffalo.edu
+      name: name6
+    title: 442 Warriors
+- code: 'CSE 446: Reinforcement Learning'
+  projects:
+  - description: Type-1 diabetes patients agents have to have to estimate the carbohydrates
+      in each meal in order to calculate the insulin dosages. Carbohydrate estimates
+      are difficult to calculate. Carbohydrate amount depends on food, ingredients,
+      and serving sizes of each item. Children in particular often lack the skills
+      to do this reliably. The standard clinical method, basal-bolus (BB) controller,
+      heavily depends on these estimates and fails to give accurate insulin dosages
+      when estimates are wrong. If unattended, these may lead to life threatening
+      high or low sugar levels. We designed a reinforcement learning agent that outperforms
+      BB controller in children when the carbohydrate inputs are noisy.
+    team:
+    - email: hetpatel@buffalo.edu
+      name: Het Patel
+    - email: sgoyal3@buffalo.edu
+      name: Shambhavi Goyal
+    - email: iramrayk@buffalo.edu
+      name: Ishita Ramrayka
+    title: Insulin Dosage Agent for Type-1 Diabetes Patients
+- code: 'CSE 487: Data Intensive Computing '
+  projects:
+  - description: 'AI Exposure and Career Outcomes Across U.S. College Programs
+
+
+      We analyzed 218,368 records linking U.S. college programs to occupations to
+      understand how AI exposure relates to median wages, projected employment growth,
+      and annual job openings. We used Pandas and Scikit-learn to explore the data
+      and built a reproducible workflow with Apache Spark on Databricks. The workflow
+      organized raw, cleaned, and analysis-ready data into Bronze, Silver, and Gold
+      Delta tables. We used Spark MLlib to reimplement selected models and compared
+      them with our earlier results using consistent data splits and evaluation metrics
+      where possible. Our analysis identified 20 highly AI-exposed occupations, including
+      software developers and data scientists, that also had high wages and strong
+      projected growth. Technology use, education requirements, and field of study
+      were stronger predictors of career outcomes than AI exposure alone.'
+    team:
+    - email: vikramda@buffalo.edu
+      name: Vikram Velankar
+    - email: smali22@buffalo.edu
+      name: Shubham Mali
+    - email: sganivad@buffalo.edu
+      name: Shashank Ganivada
+    title: MugenDB
+- code: CSE 510
+  projects:
+  - description: Afterdeploy is an AI agent that tests an Android app the way a QA
+      tester would. It opens the app on a phone, taps through real user journeys like
+      signing in and checking out, and saves each journey as a small repeatable recipe
+      with a screenshot of every step. This saved set is the baseline. When the app
+      changes, the agent walks the same journeys on the new build and compares each
+      screen to the baseline, so a screen that quietly broke gets caught. Proposed
+      baseline changes are sent to Telegram, and the baseline only moves after a human
+      approves.
+    team:
+    - email: sbhasin3@buffalo.edu
+      name: Sakshi Bhasin
+    - email: shivdh@buffalo.edu
+      name: Shivam Dhuria
+    - email: ss649@buffalo.edu
+      name: Shreyas Sridhar
+    title: AfterDeploy
+- code: 'CSE 510: Agentic AI Engineering'
+  projects:
+  - description: Github to Issue PR system
+    team:
+    - email: sjain43@buffalo.edu
+      name: Sheetal Jain
+    title: MergeWright
+- code: CSE 546
+  projects:
+  - description: A Qwen3-4B tutor trained with SFT and GRPO to guide simulated students
+      to the answer, and penalized whenever it gives the answer away.
+    team:
+    - email: shivamdh@buffalo.edu
+      name: Shivam Dhuria
+    title: 'Ask, Don''t Tell: RL for Socratic Math Tutoring'
+- code: CSE 546 - Reinforcement learning
+  projects:
+  - description: A reinforcement-learning adversary that discovers fair, avoidable
+      failures of an autonomous-vehicle driving policy at a motorway merge, finding
+      about 60 times more valid failures than random scenario generation under the
+      same simulation budget.
+    team:
+    - email: jadenpea@buffalo.edu
+      name: Jaden Peacock
+    title: Coverage-Guided Adversarial RL for AV Safety Testing
+- code: 'CSE 546: Reinforcement Learning'
+  projects:
+  - description: 'The Buffalo-Niagara International Airport (BUF) currently handles
+      its deicing operations by having crews travel to boarding gates prior to runway
+      release. However, many medium-to-large airports like BUF use a more centralized
+      approach, where after boarding, planes travel to deicing pads to be treated.
+      In 2009, such a solution was proposed at BUF, but rejected by its airlines due
+      to scheduling concerns. Thus, using a custom, data-backed, Multi Agent Reinforcement
+      Learning (MARL) environment navigated by Multi-Agent Proximal Policy Optimization-learned
+      agents, DeiceBUF asks (and answers) the question: What did that rejection of
+      centralization cost, and can learned coordination at the gates win it back? '
+    team:
+    - email: emiliegr@buffalo.edu
+      name: Emilie Griffin
+    title: 'DeiceBUF (Multi-Agent RL for BUF Airport Deicing: Gates vs. Central Pads)'
+  - description: "Buffalo is known for its harsh winters, which makes it particularly\
+      \ difficult for the Buffalo International Airport (BUF) to ensure all of its\
+      \ planes are deiced in a timely manner. Specifically, by FAA guidelines, airlines\
+      \ need to ensure that planes take off within a required time (Hold Over Time,\
+      \ HOT) frame after they are sprayed with special deicing fluid. If the time\
+      \ frame passes and the plane has not taken off, they may need to re-spray the\
+      \ plane. This becomes more expensive and also results in more delays. Historically,\
+      \ airlines have protested against BUF plans for centralized deicing, believing\
+      \ it would lead to scheduling issues. At present, BUF deices planes at each\
+      \ gate for each terminal, handling requests dynamically based on flight demand\
+      \ and dispatch rules. While this strategy has been accepted by BUF and its partner\
+      \ airlines for the airport\u2019s current operations, the potential for deliberate\
+      \ coordination to have positive impact and the conditions under which it would\
+      \ do so remain open. As such, our research aims to answer the underlying question:\
+      \ Under what operating conditions does learned coordination among deicing crews\
+      \ improve on simple dispatch rules at an airport like BUF? We aim to use a multi-agent\
+      \ system to create coordinated agents that can learn to coordinate well, examining\
+      \ the cases under which they can get more planes off the ground (and on time)\
+      \ than even carefully chosen greedy baselines."
+    team:
+    - email: ohanahma@buffalo.edu
+      name: Ohan Ahmad
+    - email: ariaorni@buffalo.edu
+      name: Aria Orni
+    title: QBUF
+- code: CSE 560
+  projects:
+  - description: HireSight is a relational database built on the LinkedIn Job Postings
+      (2023-24) dataset from Kaggle. We cleaned the raw files with Python, picked
+      5,000 postings and their 2,586 companies, and designed a 13-table schema in
+      BCNF with keys, constraints and ON DELETE rules. It answers questions like which
+      skills are in demand in each industry, what a job title pays in a given state,
+      and which companies are hiring the most.
+    team:
+    - email: sjain43@buffalo.edu
+      name: Sheetal Jain
+    - email: sbhasin@buffalo.edu
+      name: Sakshi Bhasin
+    title: HireSight
+- code: 'CSE 611: Master''s Capstone Project'
+  projects:
+  - description: 'Mazerunner is a language learning game we built for the CaLiCo Lab
+      at UB. You build a sentence one word at a time. For every blank, you get a card
+      with two words, one right and one wrong, and you swipe left or right to pick.
+      There is a short timer on each word, so you have to decide fast.
+
+
+      The app has levels, daily streaks, badges, a weekly leaderboard, and you can
+      switch between languages like Spanish and French. It works on both phone and
+      laptop. We built it with React, Flask and MySQL.'
+    team:
+    - email: sbhasin3@buffalo.edu
+      name: Sakshi Bhasin
+    - email: shivamdh@buffalo.edu
+      name: Shivam Dhuria
+    - email: ss649@buffalo.edu
+      name: Shreyas Narayanan Sridhar
+    - email: rmuni@buffalo.edu
+      name: Ram Prasad Muni
+    title: Mazerunner
+  - description: 'This project is a scavenger hunt mobile app, available on android
+      and IOS. The game is meant to be played at the Niagara Air and Space Museum,
+      by patrons wishing to learn more and interact with the exhibits in a fun way.
+      Players go around the museum trying to find exhibits matching the questions,
+      tapping their phone on a corresponding NFC tag when found. We helped develop
+      it in React Native with Expo. This semester we primarily focused on bug fixes
+      and deployment to the app stores. '
+    team:
+    - email: dharmikh@buffalo.edu
+      name: Dharmi Khadela
+    - email: aestoltm@buffalo.edu
+      name: Andrew Stoltman
+    title: Niagara Air and Space Museum Quest
+  - description: Safety Knights App
+    team:
+    - email: arajesh6@buffalo.edu
+      name: Akshay Rajesh
+    title: Safety Knights
+  - description: Inspection Web App is a web platform that streamlines appraisal and
+      inspection management. Administrators can create bids, assign jobs, and review
+      completed inspections, while inspectors can manage assignments, record item
+      details, upload photos, and communicate with administrators. Real-time updates
+      keep both sides synchronized from job assignment through final approval.
+    team:
+    - email: hdshinde@buffalo.edu
+      name: Harshvardhan Shinde
+    - email: radinahm@buffalo.edu
+      name: Radin Ahmed
+    title: Inspection App
+- code: 'CSE 676: Deep Learning'
+  projects:
+  - description: 'Identifying existing code files that require modification is an
+      important step in implementing a software specification. We study this problem
+      as repository-local retrieval: a specification is the query, files available
+      before implementation are the candidates, and modified or deleted existing files
+      provide historical relevance labels.'
+    team:
+    - email: newjimin@buffalo.edu
+      name: Jimin Shin
+    - email: ijahan4@buffalo.edu
+      name: Ishrat Jahan
+    - email: ngable@buffalo.edu
+      name: Nathan Gable
+    - email: apascare@buffalo.edu
+      name: Antonio Pascarella
+    title: JINA
+- code: CSE 799 Supervised Research
+  projects:
+  - description: Clinical Research Text Simplification
+    team:
+    - email: kundansa@buffalo.edu
+      name: Kundan Nanubala
+    title: UB IADEAS CLEAR
+- code: 'CSE-546: '
+  projects:
+  - description: 'Safe & Swift uses multi-agent reinforcement learning to control
+      the 4 traffic signals on downtown Main Street, Buffalo (Tupper, Chippewa, Huron,
+      Mohawk), where cars, pedestrians and NFTA Metro Rail trains all share the same
+      signals.
+
+      Each signal is one agent that sees its own queues, waiting pedestrians, approaching
+      trains and its neighbors'' state, and is rewarded for cutting car, pedestrian
+      and train delay while avoiding unsafe phase changes.
+
+      The simulation is built in SUMO from real data: the November 2026 OpenStreetMap
+      map, City of Buffalo traffic counts, and NFTA''s official Metro Rail timetable,
+      with the corridor ending at Mohawk St because of the current Main Street construction.'
+    team:
+    - email: jpally@buffalo.edu
+      name: Jeevan Ankith Pally
+    - email: nduvvuru@buffalo.edu
+      name: Nishith Reddy Duvvuru
+    - email: deepeshc@buffalo.edu
+      name: Deepesh C
+    title: Safe and Swift
+- code: Independent Study / Research
+  projects:
+  - description: autonomous culvert inspection robot
+    team:
+    - email: tcminor@buffalo.edu
+      name: Travis Minor
+    title: Vision-Inspect
+  - description: Forage turns UB's campus into a live scavenger hunt. Hundreds of
+      puzzles are scattered across North Campus, each hiding a unique code for players
+      to stumble upon and decipher. Players redeem these codes to climb the leaderboard,
+      unlock badges, and roll for cosmetics to trick out their profile. Since quietly
+      launching a couple weeks ago, 68 Foragers have stumbled upon the game, redeeming
+      over 700 codes and counting.
+    team:
+    - email: gavingri@buffalo.edu
+      name: Gavin Griffin
+    - email: ianragoo@buffalo.edu
+      name: Ian Ragoonanan
+    - email: ncgazzo@buffalo.edu
+      name: Natalie Gazzo
+    title: Forage
+  - description: 'A Rag based agentic system that helps Ub folks to navigate through
+      library resources '
+    team:
+    - email: kavyansh@buffalo.edu
+      name: kavyansh
+    title: 'UB Library Asistant '
+  - description: Developing algorithms to plan minimum-cost maintenance routes for
+      a network of sensors across UB North Campus. Teams start and end at a central
+      depot, each with a time limit, and the goal is to minimise total travel and
+      service time along with the number of teams needed.
+    team:
+    - email: psingh68@buffalo.edu
+      name: Pranjal Singh
+    title: Campus Sensor Service Routing
+  - description: An agentic decision layer on top of a PEFT-tuned Vision Transformer
+      that recognizes pedestrian behaviour and scene context (looking, crossing, action,
+      occlusion, weather, time of day, road presence, density) from driving video.
+      A fixed rule-based scheduler decides which LoRA adapters to run on each frame.
+      We replace it with a learned routing network that picks only the adapters each
+      frame needs, to cut latency. A confidence gate checks the safety-critical attributes
+      (Look, Cross). If they're uncertain, an escalation loop fires the skipped adapters
+      and pulls in relevant traffic-rule knowledge through retrieval-augmented generation
+      (RAG). Each decision is logged, and an LLM turns the log into a plain-language
+      explanation of what the system saw and why it acted. We evaluate accuracy, latency
+      and explanation quality on the JAAD dataset using leak-free video-level splits,
+      and test how well the router carries over to other pedestrian datasets.
+    team:
+    - email: raviraja@buffalo.edu
+      name: Ravi Rajaram Singh
+    - email: nkhan23@buffalo.edu
+      name: Nabil Ahmad Khan
+    title: Agentic RAG for Pedestrian Perception
+  - description: 'Efficient Implementations of Quantum Low-Density Parity Check Codes
+      in Distributed Quantum Computing
+
+      '
+    team:
+    - email: shahramb@buffalo.edu
+      name: Shahram Babaie
+    - email: qiao@buffalo.edu
+      name: Chunming Qiao
+    title: Chunming Qiao's Quantum Lab
+  - description: Translating visual perception directly from non-invasive neural signals
+      into high-fidelity imagery presents significant challenges due to signal noise,
+      rapid temporal dynamics, and substantial inter-subject variability. MIND-DiT
+      introduces an end-to-end multimodal diffusion transformer that replaces decoupled
+      pipelines with unified neural-visual modeling. By integrating a spatio-temporal
+      encoder to capture channel-wise topography and temporal dynamics, an Adaptive
+      Identity Evolution mechanism to continually personalize neural condition tokens
+      for unseen subjects without full model retraining, and a Unified Neural-Visual
+      Transformer that facilitates bidirectional cross-attention across all denoising
+      steps, this progression establishes a scalable, adaptive framework for direct
+      brain-to-image synthesis.
+    team:
+    - email: ritikver@buffalo.edu
+      name: Ritik Verma
+    title: MIND-DiT
+  - description: "We explore how networks built from lookup tables can process signals\
+      \ that change over time. Each table reads six bits and outputs one bit. By feeding\
+      \ previous outputs back into the network, the model can use information from\
+      \ earlier in a sequence without relying on weighted sums. On a spoken-digit\
+      \ benchmark, the best individual run reached 84.3% test accuracy. A separate,\
+      \ smaller model mapped directly to FPGA logic, but its connections could not\
+      \ be routed on the target chip. We present a redesign that uses the chip\u2019\
+      s wiring map to constrain the network\u2019s connections during training."
+    team:
+    - email: aryanpan@buffalo.edu
+      name: Aryan Pandey
+    title: Recurrent Lookup Table Networks for Temporal Processing
+  - description: This project adapts a pretrained whole-body control framework with
+      the goal of enabling a simulated humanoid to lift a rigid infant model from
+      a table with both hands, place it back, and withdraw both hands while keeping
+      the model stable and maintaining its own balance throughout the sequence.
+    team:
+    - email: shizeli@buffalo.edu
+      name: Shize Li
+    title: Lifting and Returning an Infant Model with a Simulated Humanoid
+  - description: 'RELAY is a decentralized communication and coordination framework
+      designed for environments where internet connectivity is unreliable or unavailable,
+      particularly during natural disasters and infrastructure failures.
+
+
+      Beyond offline messaging, RELAY enables incident reporting, resource management,
+      mission coordination and collaborative decision-making across disconnected devices.
+
+
+      Our research introduces PROSP (Partition-Resumable Proof-Obligation Synchronization
+      Protocol), a proposed protocol that allows devices to exchange evidence, transfer
+      unfinished verification tasks, independently validate information and combine
+      findings without relying on a central server.
+
+
+      The project explores distributed computing, fault-tolerant communication, cryptographic
+      verification and embedded systems. Preliminary software evaluation achieved
+      a 98.21% assertion pass rate, alongside 187 out of 187 successful independent
+      reference checks. Further research investigates communication efficiency, cross-platform
+      interoperability and recovery from network interruptions.'
+    team:
+    - email: sujaldat@buffalo.edu
+      name: Sujal Dattarao Bhakare
+    - email: atshalah@buffalo.edu
+      name: Atshal Ahmed Khan
+    title: 'RELAY: Resumable Evidence-Based Verification Across Disconnected Devices'
+
