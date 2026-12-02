@@ -1,113 +1,3 @@
-- code: A programming competition
-  projects:
-  - description: Starby is your desktop companion from outer space! They came from
-      the stars to give life and whimsy otherwise mundane tasks. Engage with them
-      through chats, games, and customizing with colors and accessories! They can
-      also interact with you and your computer, reacting to your work. Whether you're
-      playing or studying, Starby will light up even the most boring days!
-    team:
-    - email: legrandd@buffalo.edu
-      name: Legrand Davis
-    - email: gavingri@buffalo.edu
-      name: Gavin Griffin
-    - email: jrbudiha@buffalo.edu
-      name: Jeremy Budihardjo
-    - email: ianragoo@buffalo.edu
-      name: Ian Ragoonanan
-    title: Starby
-- code: CSE 302/303/402
-  projects:
-  - description: 'A system''s level database management system that allow you to more
-      effeciently store datalog based catalogs and data. '
-    team:
-    - email: kwu62@buffalo.edu
-      name: Ke Han Wu
-    - email: Vysockis@buffalo.edu
-      name: Daniel Romero
-    - email: nitinsur@buffalo.edu
-      name: Nitin Suresh Kumar
-    title: Draupnir
-  - description: A web-based marketplace that connects customers with local service
-      providers for scheduling, invoicing, and job management. Built to give small
-      businesses the tools of a large enterprise, without the cost or complexity.
-    team:
-    - email: ejcaskie@buffalo.edu
-      name: Ethan Caskie
-    - email: erickche@buffalo.edu
-      name: Erick Cheng
-    - email: ariaorni@buffalo.edu
-      name: Aria Orni
-    - email: jcheng53@buffalo.edu
-      name: Jason Cheng
-    - email: zaung@buffalo.edu
-      name: Zwe Aung
-    title: SVC Central
-  - description: A Choreographic Compiler
-    team:
-    - email: sjcarril@buffalo.edu
-      name: Sam Carrillo
-    - email: seangayg@buffalo.edu
-      name: Sean Gaygen
-    - email: japarke@buffalo.edu
-      name: Jaqueline Parke
-    - email: owencava@buffalo.edu
-      name: Owen Cavanaguh
-    - email: kylefolg@buffalo.edu
-      name: Kyle Folga
-    title: Pirouette
-- code: "CSE 4/546 Reinforcement Learning \u2013 Final Project"
-  projects:
-  - description: A home battery with rooftop solar can save money by storing cheap
-      or free energy and using it when electricity is expensive, but deciding when
-      to charge is a hard sequential decision. I built a battery simulator from real
-      public data (NYISO electricity prices, NREL household demand and solar for Buffalo,
-      summer 2018) and trained reinforcement learning agents to control the battery
-      every hour. On 14 days the agents never saw, my Deep Q-Network (DQN) cut the
-      daily electricity cost by 41% compared with no battery and beat a price-threshold
-      rule, Q-learning and SARSA, reaching 64% of the best possible saving. With a
-      peak-usage penalty, it also cut peak grid use by about half at almost the same
-      cost.
-    team:
-    - email: svaddi3@buffalo.edu
-      name: Sri Lakshmi Vaddi
-    title: Smart Home Battery Energy Management with Deep RL Using Real Electricity
-      Prices
-- code: 'CSE 4/546: Reinforcement Learning'
-  projects:
-  - description: 'Fewer tests, similar outcomes: an AI that learns when to treat and
-      when to check.
-
-
-      When a disease can become resistant to its drug, more treatment isn''t always
-      better, and every test costs time and money. So doctors keep facing two questions:
-      give the drug now, or hold off? Test now, or wait?
-
-
-      We trained a reinforcement learning agent to make both calls. It practises on
-      simulated prostate cancer patients, each modelled on a real patient''s record
-      from a published trial, and it only finds out how a patient is doing when it
-      chooses to pay for a test.
-
-
-      In simulation, it used about 40% fewer tests than a monthly schedule, and patients
-      went about as long before their cancer progressed. That held on patient groups
-      it had never seen. We also applied the same approach to a simulated bacterial
-      infection.
-
-
-      Stop by to try it: our web app replays a trained agent''s decisions for a patient,
-      week by week, next to a standard schedule.
-
-
-      Vaishak Girish Kumar and Sanika Najan, CSE 4/546 Reinforcement Learning. All
-      results are from computer simulation, not from treating patients.'
-    team:
-    - email: vaishakg@buffalo.edu
-      name: Vaishak Girish Kumar
-    - email: snajan@buffalo.edu
-      name: Sanika Vilas Najan
-    title: 'Group 7: Reinforcement Learning for Deciding When to Treat and When to
-      Test in Drug-Resistant Disease'
 - code: 'CSE 420 : Game Design'
   projects:
   - description: A 2D/3D(isometric) puzzle game where you solve puzzles using a perspective
@@ -141,21 +31,6 @@
     - email: aronbenc@buffalo.edu
       name: Aron Bency John
     title: LockedIn
-  - description: A CSE Professor fighting game in 2D. Professors such as Paul, Eric,
-      Ethan, and Ken Regan are able to be chosen for combat. Each character has their
-      special moves and players are able to choose different maps as the stage to
-      play as well. The game is mutliplayer, with both players choosing their professor
-      and then go against each other.
-    team:
-    - email: yulialop@buffalo.edu
-      name: Yulia Loepz Cornejo
-    - email: mli222@buffalo.edu
-      name: Maggie Li
-    - email: mtan35@buffalo.edu
-      name: Maggie Tan
-    - email: alphonsa@buffalo.edu
-      name: Alphonsa Biju
-    title: After Office Hours
   - description: 3d space on rails shooter with an unreliable narrator
     team:
     - email: tjj23@buffalo.edu
@@ -312,361 +187,21 @@
     - email: noahschn@buffalo.edu
       name: Noah
     title: 'Reboot & Rise '
-- code: 'CSE 442: Software Engineering'
-  projects:
-  - description: If Piazza and UBLearns had a child. It's a way to keep the class
-      connected, whether it's general discussion or specific study groups for general
-      study/projects. Why make a million when2meets to figure out when to study when
-      it's all in one place? This project keeps announcements, deadlines, and communication
-      all in one place.
+  - description: A CSE Professor fighting game in 2D. Professors such as Paul, Eric,
+      Ethan, and Ken Regan are able to be chosen for combat. Each character has their
+      special moves and players are able to choose different maps as the stage to
+      play as well. The game is mutliplayer, with both players choosing their professor
+      and then go against each other.
     team:
-    - email: basummer@buffalo.edu
-      name: Brendan Summers
-    - email: hollyfic@buffalo.edu
-      name: Holly Fici
-    - email: houston8@buffalo.edu
-      name: Thomas Houston
-    - email: kamilwos@buffalo.edu
-      name: Kamil Woskowiak
-    - email: saehanja@buffalo.edu
-      name: Saehan Jang
-    title: StudySpace
-  - description: Most gym apps only log your workouts. GymRanked adds a social and
-      competitive layer on top. After you create an account, you pick a training goal
-      (strength, fat loss or aerobic fitness) and tell us your experience level and
-      equipment. You choose a workout plan, then run it in an active-workout view.
-      It walks you through one exercise and one set at a time, with weight and rep
-      entry, a rest timer, and a tick on each finished exercise. Your dashboard shows
-      your history, progress and weekly goals. The leaderboard puts you in a weekly
-      competition with people who have the same training-day goal. It resets every
-      Monday, so it rewards consistency, not just who lifts the heaviest. You can
-      also join invite-only buddy groups and send other members encouragement.
-    team:
-    - email: mansurna@buffalo.edu
-      name: Mansur Nafis
-    - email: nswichma@buffalo.edu
-      name: Nicholas Wichman
-    - email: ericpadr@buffalo.edu
-      name: Eric Padron
-    - email: suryamur@buffalo.edu
-      name: Surya Murugesan
-    - email: sdwinken@buffalo.edu
-      name: Samuel Winkens
-    title: GymRank
-  - description: Notely is a study workspace for university students that keeps course
-      notes, class schedules, assignments, and deadlines in one place. Students add
-      their courses, upload a syllabus to pull its classes and deadlines into a week
-      and month planner, take formatted notes for each lecture, and share notes or
-      a whole course schedule with classmates with view or edit access. It's built
-      with React and TypeScript on a PHP and MySQL server, with secure accounts (hashed
-      passwords, recovery codes, rate limits) and automated browser and server tests,
-      and it works on phones, tablets, and laptops.
-    team:
-    - email: acsinchi@buffalo.edu
-      name: Anthony Sinchi
-    - email: okvarney@buffalo.edu
-      name: Oliver Varney
-    - email: gzhang7@buffalo.edu
-      name: Caleb Zhang
-    - email: sungukka@buffalo.edu
-      name: Sunguk Kang
-    - email: erinhasa@buffalo.edu
-      name: Erin Hasani
-    title: Notely (team Noters)
-  - description: To The Moon is a stock tracking app that offers a wide range of tools
-      to monitor the market.
-    team:
-    - email: zjshemen@buffalo.edu
-      name: Zachary Shemendera
-    - email: landerss@buffalo.edu
-      name: Landers Sanchez
-    - email: mmfernan@buffalo.edu
-      name: Michael Fernandez
-    - email: ericoheb@buffalo.edu
-      name: Eric Ohebshalom
-    - email: derekkie@buffalo.edu
-      name: Derek Kiefer
-    title: To The Moon
-  - description: 'FocusPet: study hard, raise a pet. FocusPet makes productivity a
-      game. Set up your subjects and tasks, start a focus timer, and earn coins for
-      every session you finish. If you quit early, you get nothing. Spend your coins
-      on a new pixel pet (a chick, a cat, a bunny and many more) and outfit it with
-      crowns, scarves glasses, etc in your barn, then add friends and show off what
-      you''ve built and race to see who was most focussed each week. Behind the cute
-      art is a full-stack app: a React and Vite frontend and a PHP REST API with secure
-      session-based login, recurring task schedules and real-time notifications.'
-    team:
-    - email: camdenba@buffalo.edu
-      name: name1
-    - email: eifreema@buffalo.edu
-      name: name2
-    - email: kjnie@buffalo.edu
-      name: name3
-    - email: ajgelina@buffalo.edu
-      name: name4
-    - email: jsvolchy@buffalo.edu
-      name: name5
-    - email: dharmikh@buffalo.edu
-      name: name6
-    title: Double || Nothing
-  - description: 'Vitals: take control of your blood pressure. Vitals makes it easy
-      to stay on top of your blood pressure. You can log your systolic, diastolic
-      and pulse readings in seconds, keep track of the medications that help keep
-      your numbers in check, and never miss a doctor''s appointment thanks to a weekly
-      calendar. A health journal lets you note how you''re feeling alongside your
-      readings, and you can invite a family member or caregiver by email so they can
-      keep an eye on things with you. Behind it is a full-stack app with a React,
-      TypeScript and Tailwind frontend and a PHP REST API.'
-    team:
-    - email: ryanpris@buffalo.edu
-      name: name1
-    - email: emmaress@buffalo.edu
-      name: name2
-    - email: ravenbar@buffalo.edu
-      name: name3
-    - email: cdfox2@buffalo.edu
-      name: name4
-    - email: mbkatumb@buffalo.edu
-      name: name5
-    - email: dharmikh@buffalo.edu
-      name: name6
-    title: 442 Warriors
-- code: 'CSE 446: Reinforcement Learning'
-  projects:
-  - description: Type-1 diabetes patients agents have to have to estimate the carbohydrates
-      in each meal in order to calculate the insulin dosages. Carbohydrate estimates
-      are difficult to calculate. Carbohydrate amount depends on food, ingredients,
-      and serving sizes of each item. Children in particular often lack the skills
-      to do this reliably. The standard clinical method, basal-bolus (BB) controller,
-      heavily depends on these estimates and fails to give accurate insulin dosages
-      when estimates are wrong. If unattended, these may lead to life threatening
-      high or low sugar levels. We designed a reinforcement learning agent that outperforms
-      BB controller in children when the carbohydrate inputs are noisy.
-    team:
-    - email: hetpatel@buffalo.edu
-      name: Het Patel
-    - email: sgoyal3@buffalo.edu
-      name: Shambhavi Goyal
-    - email: iramrayk@buffalo.edu
-      name: Ishita Ramrayka
-    title: Insulin Dosage Agent for Type-1 Diabetes Patients
-- code: 'CSE 487: Data Intensive Computing '
-  projects:
-  - description: 'AI Exposure and Career Outcomes Across U.S. College Programs
-
-
-      We analyzed 218,368 records linking U.S. college programs to occupations to
-      understand how AI exposure relates to median wages, projected employment growth,
-      and annual job openings. We used Pandas and Scikit-learn to explore the data
-      and built a reproducible workflow with Apache Spark on Databricks. The workflow
-      organized raw, cleaned, and analysis-ready data into Bronze, Silver, and Gold
-      Delta tables. We used Spark MLlib to reimplement selected models and compared
-      them with our earlier results using consistent data splits and evaluation metrics
-      where possible. Our analysis identified 20 highly AI-exposed occupations, including
-      software developers and data scientists, that also had high wages and strong
-      projected growth. Technology use, education requirements, and field of study
-      were stronger predictors of career outcomes than AI exposure alone.'
-    team:
-    - email: vikramda@buffalo.edu
-      name: Vikram Velankar
-    - email: smali22@buffalo.edu
-      name: Shubham Mali
-    - email: sganivad@buffalo.edu
-      name: Shashank Ganivada
-    title: MugenDB
-- code: CSE 510
-  projects:
-  - description: Afterdeploy is an AI agent that tests an Android app the way a QA
-      tester would. It opens the app on a phone, taps through real user journeys like
-      signing in and checking out, and saves each journey as a small repeatable recipe
-      with a screenshot of every step. This saved set is the baseline. When the app
-      changes, the agent walks the same journeys on the new build and compares each
-      screen to the baseline, so a screen that quietly broke gets caught. Proposed
-      baseline changes are sent to Telegram, and the baseline only moves after a human
-      approves.
-    team:
-    - email: sbhasin3@buffalo.edu
-      name: Sakshi Bhasin
-    - email: shivdh@buffalo.edu
-      name: Shivam Dhuria
-    - email: ss649@buffalo.edu
-      name: Shreyas Sridhar
-    title: AfterDeploy
-- code: 'CSE 510: Agentic AI Engineering'
-  projects:
-  - description: Github to Issue PR system
-    team:
-    - email: sjain43@buffalo.edu
-      name: Sheetal Jain
-    title: MergeWright
-- code: CSE 546
-  projects:
-  - description: A Qwen3-4B tutor trained with SFT and GRPO to guide simulated students
-      to the answer, and penalized whenever it gives the answer away.
-    team:
-    - email: shivamdh@buffalo.edu
-      name: Shivam Dhuria
-    title: 'Ask, Don''t Tell: RL for Socratic Math Tutoring'
-- code: CSE 546 - Reinforcement learning
-  projects:
-  - description: A reinforcement-learning adversary that discovers fair, avoidable
-      failures of an autonomous-vehicle driving policy at a motorway merge, finding
-      about 60 times more valid failures than random scenario generation under the
-      same simulation budget.
-    team:
-    - email: jadenpea@buffalo.edu
-      name: Jaden Peacock
-    title: Coverage-Guided Adversarial RL for AV Safety Testing
-- code: 'CSE 546: Reinforcement Learning'
-  projects:
-  - description: 'The Buffalo-Niagara International Airport (BUF) currently handles
-      its deicing operations by having crews travel to boarding gates prior to runway
-      release. However, many medium-to-large airports like BUF use a more centralized
-      approach, where after boarding, planes travel to deicing pads to be treated.
-      In 2009, such a solution was proposed at BUF, but rejected by its airlines due
-      to scheduling concerns. Thus, using a custom, data-backed, Multi Agent Reinforcement
-      Learning (MARL) environment navigated by Multi-Agent Proximal Policy Optimization-learned
-      agents, DeiceBUF asks (and answers) the question: What did that rejection of
-      centralization cost, and can learned coordination at the gates win it back? '
-    team:
-    - email: emiliegr@buffalo.edu
-      name: Emilie Griffin
-    title: 'DeiceBUF (Multi-Agent RL for BUF Airport Deicing: Gates vs. Central Pads)'
-  - description: "Buffalo is known for its harsh winters, which makes it particularly\
-      \ difficult for the Buffalo International Airport (BUF) to ensure all of its\
-      \ planes are deiced in a timely manner. Specifically, by FAA guidelines, airlines\
-      \ need to ensure that planes take off within a required time (Hold Over Time,\
-      \ HOT) frame after they are sprayed with special deicing fluid. If the time\
-      \ frame passes and the plane has not taken off, they may need to re-spray the\
-      \ plane. This becomes more expensive and also results in more delays. Historically,\
-      \ airlines have protested against BUF plans for centralized deicing, believing\
-      \ it would lead to scheduling issues. At present, BUF deices planes at each\
-      \ gate for each terminal, handling requests dynamically based on flight demand\
-      \ and dispatch rules. While this strategy has been accepted by BUF and its partner\
-      \ airlines for the airport\u2019s current operations, the potential for deliberate\
-      \ coordination to have positive impact and the conditions under which it would\
-      \ do so remain open. As such, our research aims to answer the underlying question:\
-      \ Under what operating conditions does learned coordination among deicing crews\
-      \ improve on simple dispatch rules at an airport like BUF? We aim to use a multi-agent\
-      \ system to create coordinated agents that can learn to coordinate well, examining\
-      \ the cases under which they can get more planes off the ground (and on time)\
-      \ than even carefully chosen greedy baselines."
-    team:
-    - email: ohanahma@buffalo.edu
-      name: Ohan Ahmad
-    - email: ariaorni@buffalo.edu
-      name: Aria Orni
-    title: QBUF
-- code: CSE 560
-  projects:
-  - description: HireSight is a relational database built on the LinkedIn Job Postings
-      (2023-24) dataset from Kaggle. We cleaned the raw files with Python, picked
-      5,000 postings and their 2,586 companies, and designed a 13-table schema in
-      BCNF with keys, constraints and ON DELETE rules. It answers questions like which
-      skills are in demand in each industry, what a job title pays in a given state,
-      and which companies are hiring the most.
-    team:
-    - email: sjain43@buffalo.edu
-      name: Sheetal Jain
-    - email: sbhasin@buffalo.edu
-      name: Sakshi Bhasin
-    title: HireSight
-- code: 'CSE 611: Master''s Capstone Project'
-  projects:
-  - description: 'Mazerunner is a language learning game we built for the CaLiCo Lab
-      at UB. You build a sentence one word at a time. For every blank, you get a card
-      with two words, one right and one wrong, and you swipe left or right to pick.
-      There is a short timer on each word, so you have to decide fast.
-
-
-      The app has levels, daily streaks, badges, a weekly leaderboard, and you can
-      switch between languages like Spanish and French. It works on both phone and
-      laptop. We built it with React, Flask and MySQL.'
-    team:
-    - email: sbhasin3@buffalo.edu
-      name: Sakshi Bhasin
-    - email: shivamdh@buffalo.edu
-      name: Shivam Dhuria
-    - email: ss649@buffalo.edu
-      name: Shreyas Narayanan Sridhar
-    - email: rmuni@buffalo.edu
-      name: Ram Prasad Muni
-    title: Mazerunner
-  - description: 'This project is a scavenger hunt mobile app, available on android
-      and IOS. The game is meant to be played at the Niagara Air and Space Museum,
-      by patrons wishing to learn more and interact with the exhibits in a fun way.
-      Players go around the museum trying to find exhibits matching the questions,
-      tapping their phone on a corresponding NFC tag when found. We helped develop
-      it in React Native with Expo. This semester we primarily focused on bug fixes
-      and deployment to the app stores. '
-    team:
-    - email: dharmikh@buffalo.edu
-      name: Dharmi Khadela
-    - email: aestoltm@buffalo.edu
-      name: Andrew Stoltman
-    title: Niagara Air and Space Museum Quest
-  - description: Safety Knights App
-    team:
-    - email: arajesh6@buffalo.edu
-      name: Akshay Rajesh
-    title: Safety Knights
-  - description: Inspection Web App is a web platform that streamlines appraisal and
-      inspection management. Administrators can create bids, assign jobs, and review
-      completed inspections, while inspectors can manage assignments, record item
-      details, upload photos, and communicate with administrators. Real-time updates
-      keep both sides synchronized from job assignment through final approval.
-    team:
-    - email: hdshinde@buffalo.edu
-      name: Harshvardhan Shinde
-    - email: radinahm@buffalo.edu
-      name: Radin Ahmed
-    title: Inspection App
-- code: 'CSE 676: Deep Learning'
-  projects:
-  - description: 'Identifying existing code files that require modification is an
-      important step in implementing a software specification. We study this problem
-      as repository-local retrieval: a specification is the query, files available
-      before implementation are the candidates, and modified or deleted existing files
-      provide historical relevance labels.'
-    team:
-    - email: newjimin@buffalo.edu
-      name: Jimin Shin
-    - email: ijahan4@buffalo.edu
-      name: Ishrat Jahan
-    - email: ngable@buffalo.edu
-      name: Nathan Gable
-    - email: apascare@buffalo.edu
-      name: Antonio Pascarella
-    title: JINA
-- code: CSE 799 Supervised Research
-  projects:
-  - description: Clinical Research Text Simplification
-    team:
-    - email: kundansa@buffalo.edu
-      name: Kundan Nanubala
-    title: UB IADEAS CLEAR
-- code: 'CSE-546: '
-  projects:
-  - description: 'Safe & Swift uses multi-agent reinforcement learning to control
-      the 4 traffic signals on downtown Main Street, Buffalo (Tupper, Chippewa, Huron,
-      Mohawk), where cars, pedestrians and NFTA Metro Rail trains all share the same
-      signals.
-
-      Each signal is one agent that sees its own queues, waiting pedestrians, approaching
-      trains and its neighbors'' state, and is rewarded for cutting car, pedestrian
-      and train delay while avoiding unsafe phase changes.
-
-      The simulation is built in SUMO from real data: the November 2026 OpenStreetMap
-      map, City of Buffalo traffic counts, and NFTA''s official Metro Rail timetable,
-      with the corridor ending at Mohawk St because of the current Main Street construction.'
-    team:
-    - email: jpally@buffalo.edu
-      name: Jeevan Ankith Pally
-    - email: nduvvuru@buffalo.edu
-      name: Nishith Reddy Duvvuru
-    - email: deepeshc@buffalo.edu
-      name: Deepesh C
-    title: Safe and Swift
+    - email: yulialop@buffalo.edu
+      name: Yulia Loepz Cornejo
+    - email: mli222@buffalo.edu
+      name: Maggie Li
+    - email: mtan35@buffalo.edu
+      name: Maggie Tan
+    - email: alphonsa@buffalo.edu
+      name: Alphonsa Biju
+    title: After Office Hours
 - code: Independent Study / Research
   projects:
   - description: autonomous culvert inspection robot
@@ -791,4 +326,608 @@
     - email: atshalah@buffalo.edu
       name: Atshal Ahmed Khan
     title: 'RELAY: Resumable Evidence-Based Verification Across Disconnected Devices'
+  - description: When an ambulance finishes a call, where should it wait for the next
+      one? Most EMS systems send it back to a fixed home station. I treat each ambulance
+      as a reinforcement-learning agent in a multi-agent simulator built from 33,425
+      real 2024 FDNY EMS calls on Staten Island and the real OpenStreetMap road network,
+      validated against real response times. A multi-agent PPO (MAPPO) policy, whose
+      critic also sees upcoming calls during training, responds 2.8% faster on average
+      and about 1 minute faster at the 90th percentile than fixed stations on three
+      held-out months. The project also maps the trade-off between speed and fairness
+      across neighborhoods. The demo is an animated map of a real day comparing both
+      policies side by side.
+    team:
+    - email: arevanka@buffalo.edu
+      name: Akshay
+    title: Multi-Agent RL for Ambulance Repositioning on Real NYC EMS Data
+  - description: Socra is a research project on how AI tutors should be brought into
+      education without doing the learning for students. Students who get full answers
+      from AI tend to do worse once the AI is taken away, so we are building and testing
+      a tutor that guides instead of gives. We start with intro programming, CS1 and
+      CS2, where the tutor never writes the solution on graded work. It asks questions
+      and gives more help only while a student stays stuck, and we study how students
+      learn with it.
+    team:
+    - email: tejasgov@buffalo.edu
+      name: Tejas Govind
+    - email: atshalah@buffalo.edu
+      name: Atshal Ahmed Khan
+    title: Socra
+  - description: 'How a movie makes us feel is a major part of
+
+      the viewing experience. We summarize full-
+
+      length movies into short summaries that
+
+      preserve the emotional arousal of the original
+
+      along with the key turning points of its story.
+
+      Our hybrid extractive-abstractive method keeps
+
+      the key frames of the movie and generates the
+
+      remaining portion.'
+    team:
+    - email: nghimire@buffalo.edu
+      name: Nagendra Ghimire
+    title: A Hybrid Extractive-Abstractive Framework for Affective Movie Summarization
+  - description: GridWatch NY flags unusual electricity use across New York State.
+      We trained Apache Spark models on 2023 NYISO load and weather data, then scored
+      every hour of 2024 in 11 zones. The result is 73 labeled events an analyst can
+      review, plus an interactive web app where visitors can also test their own data.
+    team:
+    - email: jashinis@buffalo.edu
+      name: Jashini Shyni Mallidi
+    - email: saidharm@buffalo.edu
+      name: Sai Dharmik Kasaragadda
+    - email: ssadhula@buffalo.edu
+      name: Shreya Reddy Sadhula
+    title: Data Wizards
+- code: 'CSE 510: Agentic AI Engineering'
+  projects:
+  - description: Github to Issue PR system
+    team:
+    - email: sjain43@buffalo.edu
+      name: Sheetal Jain
+    title: MergeWright
+- code: A programming competition
+  projects:
+  - description: Starby is your desktop companion from outer space! They came from
+      the stars to give life and whimsy otherwise mundane tasks. Engage with them
+      through chats, games, and customizing with colors and accessories! They can
+      also interact with you and your computer, reacting to your work. Whether you're
+      playing or studying, Starby will light up even the most boring days!
+    team:
+    - email: legrandd@buffalo.edu
+      name: Legrand Davis
+    - email: gavingri@buffalo.edu
+      name: Gavin Griffin
+    - email: jrbudiha@buffalo.edu
+      name: Jeremy Budihardjo
+    - email: ianragoo@buffalo.edu
+      name: Ian Ragoonanan
+    title: Starby
+- code: CSE 302/303/402
+  projects:
+  - description: 'A system''s level database management system that allow you to more
+      effeciently store datalog based catalogs and data. '
+    team:
+    - email: kwu62@buffalo.edu
+      name: Ke Han Wu
+    - email: Vysockis@buffalo.edu
+      name: Daniel Romero
+    - email: nitinsur@buffalo.edu
+      name: Nitin Suresh Kumar
+    title: Draupnir
+  - description: A web-based marketplace that connects customers with local service
+      providers for scheduling, invoicing, and job management. Built to give small
+      businesses the tools of a large enterprise, without the cost or complexity.
+    team:
+    - email: ejcaskie@buffalo.edu
+      name: Ethan Caskie
+    - email: erickche@buffalo.edu
+      name: Erick Cheng
+    - email: ariaorni@buffalo.edu
+      name: Aria Orni
+    - email: jcheng53@buffalo.edu
+      name: Jason Cheng
+    - email: zaung@buffalo.edu
+      name: Zwe Aung
+    title: SVC Central
+  - description: A Choreographic Compiler
+    team:
+    - email: sjcarril@buffalo.edu
+      name: Sam Carrillo
+    - email: seangayg@buffalo.edu
+      name: Sean Gaygen
+    - email: japarke@buffalo.edu
+      name: Jaqueline Parke
+    - email: owencava@buffalo.edu
+      name: Owen Cavanaguh
+    - email: kylefolg@buffalo.edu
+      name: Kyle Folga
+    title: Pirouette
+  - description: Curbit is an app designed to help you curb your screentime addiction
+      by harnessing the power of your friends and family.
+    team:
+    - email: yasenyan@buffalo.edu
+      name: Yasen Yanchev
+    - email: ammaarsh@buffalo.edu
+      name: Ammaar Shaikh
+    - email: ljceller@buffalo.edu
+      name: Lillian Celleri
+    - email: mchu9@buffalo.edu
+      name: Matthew Chu
+    - email: zaidarsh@buffalo.edu
+      name: Zaid Arshad
+    title: Curbit
+- code: 'CSE 442: Software Engineering'
+  projects:
+  - description: If Piazza and UBLearns had a child. It's a way to keep the class
+      connected, whether it's general discussion or specific study groups for general
+      study/projects. Why make a million when2meets to figure out when to study when
+      it's all in one place? This project keeps announcements, deadlines, and communication
+      all in one place.
+    team:
+    - email: basummer@buffalo.edu
+      name: Brendan Summers
+    - email: hollyfic@buffalo.edu
+      name: Holly Fici
+    - email: houston8@buffalo.edu
+      name: Thomas Houston
+    - email: kamilwos@buffalo.edu
+      name: Kamil Woskowiak
+    - email: saehanja@buffalo.edu
+      name: Saehan Jang
+    title: StudySpace
+  - description: Most gym apps only log your workouts. GymRanked adds a social and
+      competitive layer on top. After you create an account, you pick a training goal
+      (strength, fat loss or aerobic fitness) and tell us your experience level and
+      equipment. You choose a workout plan, then run it in an active-workout view.
+      It walks you through one exercise and one set at a time, with weight and rep
+      entry, a rest timer, and a tick on each finished exercise. Your dashboard shows
+      your history, progress and weekly goals. The leaderboard puts you in a weekly
+      competition with people who have the same training-day goal. It resets every
+      Monday, so it rewards consistency, not just who lifts the heaviest. You can
+      also join invite-only buddy groups and send other members encouragement.
+    team:
+    - email: mansurna@buffalo.edu
+      name: Mansur Nafis
+    - email: nswichma@buffalo.edu
+      name: Nicholas Wichman
+    - email: ericpadr@buffalo.edu
+      name: Eric Padron
+    - email: suryamur@buffalo.edu
+      name: Surya Murugesan
+    - email: sdwinken@buffalo.edu
+      name: Samuel Winkens
+    title: GymRank
+  - description: Notely is a study workspace for university students that keeps course
+      notes, class schedules, assignments, and deadlines in one place. Students add
+      their courses, upload a syllabus to pull its classes and deadlines into a week
+      and month planner, take formatted notes for each lecture, and share notes or
+      a whole course schedule with classmates with view or edit access. It's built
+      with React and TypeScript on a PHP and MySQL server, with secure accounts (hashed
+      passwords, recovery codes, rate limits) and automated browser and server tests,
+      and it works on phones, tablets, and laptops.
+    team:
+    - email: acsinchi@buffalo.edu
+      name: Anthony Sinchi
+    - email: okvarney@buffalo.edu
+      name: Oliver Varney
+    - email: gzhang7@buffalo.edu
+      name: Caleb Zhang
+    - email: sungukka@buffalo.edu
+      name: Sunguk Kang
+    - email: erinhasa@buffalo.edu
+      name: Erin Hasani
+    title: Notely (team Noters)
+  - description: To The Moon is a stock tracking app that offers a wide range of tools
+      to monitor the market.
+    team:
+    - email: zjshemen@buffalo.edu
+      name: Zachary Shemendera
+    - email: landerss@buffalo.edu
+      name: Landers Sanchez
+    - email: mmfernan@buffalo.edu
+      name: Michael Fernandez
+    - email: ericoheb@buffalo.edu
+      name: Eric Ohebshalom
+    - email: derekkie@buffalo.edu
+      name: Derek Kiefer
+    title: To The Moon
+  - description: 'FocusPet: study hard, raise a pet. FocusPet makes productivity a
+      game. Set up your subjects and tasks, start a focus timer, and earn coins for
+      every session you finish. If you quit early, you get nothing. Spend your coins
+      on a new pixel pet (a chick, a cat, a bunny and many more) and outfit it with
+      crowns, scarves glasses, etc in your barn, then add friends and show off what
+      you''ve built and race to see who was most focussed each week. Behind the cute
+      art is a full-stack app: a React and Vite frontend and a PHP REST API with secure
+      session-based login, recurring task schedules and real-time notifications.'
+    team:
+    - email: camdenba@buffalo.edu
+      name: name1
+    - email: eifreema@buffalo.edu
+      name: name2
+    - email: kjnie@buffalo.edu
+      name: name3
+    - email: ajgelina@buffalo.edu
+      name: name4
+    - email: jsvolchy@buffalo.edu
+      name: name5
+    - email: dharmikh@buffalo.edu
+      name: name6
+    title: Double || Nothing
+  - description: 'Vitals: take control of your blood pressure. Vitals makes it easy
+      to stay on top of your blood pressure. You can log your systolic, diastolic
+      and pulse readings in seconds, keep track of the medications that help keep
+      your numbers in check, and never miss a doctor''s appointment thanks to a weekly
+      calendar. A health journal lets you note how you''re feeling alongside your
+      readings, and you can invite a family member or caregiver by email so they can
+      keep an eye on things with you. Behind it is a full-stack app with a React,
+      TypeScript and Tailwind frontend and a PHP REST API.'
+    team:
+    - email: ryanpris@buffalo.edu
+      name: name1
+    - email: emmaress@buffalo.edu
+      name: name2
+    - email: ravenbar@buffalo.edu
+      name: name3
+    - email: cdfox2@buffalo.edu
+      name: name4
+    - email: mbkatumb@buffalo.edu
+      name: name5
+    - email: dharmikh@buffalo.edu
+      name: name6
+    title: 442 Warriors
+  - description: A centralized website for all information on emulators and video
+      game emulation. EmuHub provides emulator catalogs, forums, emulator news, video
+      guides, a thriving community of enthusiasts of all skill levels, and so much
+      more!
+    team:
+    - email: mjdomzal@buffalo.edu
+      name: Matthew Domzalski
+    - email: jackwals@buffalo.edu
+      name: Jack Walsh
+    - email: Fronc@buffalo.edu
+      name: Patrick Godawa
+    - email: magdymoh@buffalo.edu
+      name: Magdy Venssa Mohamed
+    title: EmuHub
+- code: CSE 546 - Reinforcement learning
+  projects:
+  - description: A reinforcement-learning adversary that discovers fair, avoidable
+      failures of an autonomous-vehicle driving policy at a motorway merge, finding
+      about 60 times more valid failures than random scenario generation under the
+      same simulation budget.
+    team:
+    - email: jadenpea@buffalo.edu
+      name: Jaden Peacock
+    title: Coverage-Guided Adversarial RL for AV Safety Testing
+- code: 'CSE 611: Master''s Capstone Project'
+  projects:
+  - description: 'Mazerunner is a language learning game we built for the CaLiCo Lab
+      at UB. You build a sentence one word at a time. For every blank, you get a card
+      with two words, one right and one wrong, and you swipe left or right to pick.
+      There is a short timer on each word, so you have to decide fast.
+
+
+      The app has levels, daily streaks, badges, a weekly leaderboard, and you can
+      switch between languages like Spanish and French. It works on both phone and
+      laptop. We built it with React, Flask and MySQL.'
+    team:
+    - email: sbhasin3@buffalo.edu
+      name: Sakshi Bhasin
+    - email: shivamdh@buffalo.edu
+      name: Shivam Dhuria
+    - email: ss649@buffalo.edu
+      name: Shreyas Narayanan Sridhar
+    - email: rmuni@buffalo.edu
+      name: Ram Prasad Muni
+    title: Mazerunner
+  - description: 'This project is a scavenger hunt mobile app, available on android
+      and IOS. The game is meant to be played at the Niagara Air and Space Museum,
+      by patrons wishing to learn more and interact with the exhibits in a fun way.
+      Players go around the museum trying to find exhibits matching the questions,
+      tapping their phone on a corresponding NFC tag when found. We helped develop
+      it in React Native with Expo. This semester we primarily focused on bug fixes
+      and deployment to the app stores. '
+    team:
+    - email: dharmikh@buffalo.edu
+      name: Dharmi Khadela
+    - email: aestoltm@buffalo.edu
+      name: Andrew Stoltman
+    title: Niagara Air and Space Museum Quest
+  - description: Safety Knights App
+    team:
+    - email: arajesh6@buffalo.edu
+      name: Akshay Rajesh
+    title: Safety Knights
+  - description: Inspection Web App is a web platform that streamlines appraisal and
+      inspection management. Administrators can create bids, assign jobs, and review
+      completed inspections, while inspectors can manage assignments, record item
+      details, upload photos, and communicate with administrators. Real-time updates
+      keep both sides synchronized from job assignment through final approval.
+    team:
+    - email: hdshinde@buffalo.edu
+      name: Harshvardhan Shinde
+    - email: radinahm@buffalo.edu
+      name: Radin Ahmed
+    title: Inspection App
+- code: CSE 560
+  projects:
+  - description: HireSight is a relational database built on the LinkedIn Job Postings
+      (2023-24) dataset from Kaggle. We cleaned the raw files with Python, picked
+      5,000 postings and their 2,586 companies, and designed a 13-table schema in
+      BCNF with keys, constraints and ON DELETE rules. It answers questions like which
+      skills are in demand in each industry, what a job title pays in a given state,
+      and which companies are hiring the most.
+    team:
+    - email: sjain43@buffalo.edu
+      name: Sheetal Jain
+    - email: sbhasin@buffalo.edu
+      name: Sakshi Bhasin
+    title: HireSight
+- code: 'CSE 676: Deep Learning'
+  projects:
+  - description: 'Identifying existing code files that require modification is an
+      important step in implementing a software specification. We study this problem
+      as repository-local retrieval: a specification is the query, files available
+      before implementation are the candidates, and modified or deleted existing files
+      provide historical relevance labels.'
+    team:
+    - email: newjimin@buffalo.edu
+      name: Jimin Shin
+    - email: ijahan4@buffalo.edu
+      name: Ishrat Jahan
+    - email: ngable@buffalo.edu
+      name: Nathan Gable
+    - email: apascare@buffalo.edu
+      name: Antonio Pascarella
+    title: JINA
+- code: 'CSE 487: Data Intensive Computing '
+  projects:
+  - description: 'AI Exposure and Career Outcomes Across U.S. College Programs
+
+
+      We analyzed 218,368 records linking U.S. college programs to occupations to
+      understand how AI exposure relates to median wages, projected employment growth,
+      and annual job openings. We used Pandas and Scikit-learn to explore the data
+      and built a reproducible workflow with Apache Spark on Databricks. The workflow
+      organized raw, cleaned, and analysis-ready data into Bronze, Silver, and Gold
+      Delta tables. We used Spark MLlib to reimplement selected models and compared
+      them with our earlier results using consistent data splits and evaluation metrics
+      where possible. Our analysis identified 20 highly AI-exposed occupations, including
+      software developers and data scientists, that also had high wages and strong
+      projected growth. Technology use, education requirements, and field of study
+      were stronger predictors of career outcomes than AI exposure alone.'
+    team:
+    - email: vikramda@buffalo.edu
+      name: Vikram Velankar
+    - email: smali22@buffalo.edu
+      name: Shubham Mali
+    - email: sganivad@buffalo.edu
+      name: Shashank Ganivada
+    title: MugenDB
+- code: 'CSE 4/546: Reinforcement Learning'
+  projects:
+  - description: 'Fewer tests, similar outcomes: an AI that learns when to treat and
+      when to check.
+
+
+      When a disease can become resistant to its drug, more treatment isn''t always
+      better, and every test costs time and money. So doctors keep facing two questions:
+      give the drug now, or hold off? Test now, or wait?
+
+
+      We trained a reinforcement learning agent to make both calls. It practises on
+      simulated prostate cancer patients, each modelled on a real patient''s record
+      from a published trial, and it only finds out how a patient is doing when it
+      chooses to pay for a test.
+
+
+      In simulation, it used about 40% fewer tests than a monthly schedule, and patients
+      went about as long before their cancer progressed. That held on patient groups
+      it had never seen. We also applied the same approach to a simulated bacterial
+      infection.
+
+
+      Stop by to try it: our web app replays a trained agent''s decisions for a patient,
+      week by week, next to a standard schedule.
+
+
+      Vaishak Girish Kumar and Sanika Najan, CSE 4/546 Reinforcement Learning. All
+      results are from computer simulation, not from treating patients.'
+    team:
+    - email: vaishakg@buffalo.edu
+      name: Vaishak Girish Kumar
+    - email: snajan@buffalo.edu
+      name: Sanika Vilas Najan
+    title: 'Group 7: Reinforcement Learning for Deciding When to Treat and When to
+      Test in Drug-Resistant Disease'
+  - description: "We trained RL agents to decide which patient gets the next bed in\
+      \ a simulated emergency department. Our DQN agents learned triage on their own,\
+      \ matching the best hand-made priority rule, and when we rewarded meeting triage\
+      \ time targets they cut the longest patient waits by 10\u201320 minutes."
+    team:
+    - email: harshaad@buffalo.edu
+      name: Harsha Lolabattu
+    - email: dilipgou@buffalo.edu
+      name: Dilip Nallamasa
+    title: 'QuickCare-RL: Emergency Department Resource Scheduling with Reinforcement
+      Learning (Team 24)'
+- code: CSE 546
+  projects:
+  - description: A Qwen3-4B tutor trained with SFT and GRPO to guide simulated students
+      to the answer, and penalized whenever it gives the answer away.
+    team:
+    - email: shivamdh@buffalo.edu
+      name: Shivam Dhuria
+    title: 'Ask, Don''t Tell: RL for Socratic Math Tutoring'
+- code: 'CSE 546: Reinforcement Learning'
+  projects:
+  - description: "Buffalo is known for its harsh winters, which makes it particularly\
+      \ difficult for the Buffalo International Airport (BUF) to ensure all of its\
+      \ planes are deiced in a timely manner. Specifically, by FAA guidelines, airlines\
+      \ need to ensure that planes take off within a required time (Hold Over Time,\
+      \ HOT) frame after they are sprayed with special deicing fluid. If the time\
+      \ frame passes and the plane has not taken off, they may need to re-spray the\
+      \ plane. This becomes more expensive and also results in more delays. Historically,\
+      \ airlines have protested against BUF plans for centralized deicing, believing\
+      \ it would lead to scheduling issues. At present, BUF deices planes at each\
+      \ gate for each terminal, handling requests dynamically based on flight demand\
+      \ and dispatch rules. While this strategy has been accepted by BUF and its partner\
+      \ airlines for the airport\u2019s current operations, the potential for deliberate\
+      \ coordination to have positive impact and the conditions under which it would\
+      \ do so remain open. As such, our research aims to answer the underlying question:\
+      \ Under what operating conditions does learned coordination among deicing crews\
+      \ improve on simple dispatch rules at an airport like BUF? We aim to use a multi-agent\
+      \ system to create coordinated agents that can learn to coordinate well, examining\
+      \ the cases under which they can get more planes off the ground (and on time)\
+      \ than even carefully chosen greedy baselines."
+    team:
+    - email: ohanahma@buffalo.edu
+      name: Ohan Ahmad
+    - email: ariaorni@buffalo.edu
+      name: Aria Orni
+    title: QBUF
+  - description: 'The Buffalo-Niagara International Airport (BUF) currently handles
+      its deicing operations by having crews travel to boarding gates prior to runway
+      release. However, many medium-to-large airports like BUF use a more centralized
+      approach, where after boarding, planes travel to deicing pads to be treated.
+      In 2009, such a solution was proposed at BUF, but rejected by its airlines due
+      to scheduling concerns. Thus, using a custom, data-backed, Multi Agent Reinforcement
+      Learning (MARL) environment navigated by Multi-Agent Proximal Policy Optimization-learned
+      agents, DeiceBUF asks (and answers) the question: What did that rejection of
+      centralization cost, and can learned coordination at the gates win it back? '
+    team:
+    - email: emiliegr@buffalo.edu
+      name: Emilie Griffin
+    title: 'DeiceBUF (Multi-Agent RL for BUF Airport Deicing: Gates vs. Central Pads)'
+  - description: We study two robots in a reinforcement learning environment, sharing
+      rewards and requiring to pickup and dropoff packages while passing through narrow
+      aisle gaps and shelves. We built our own environment and attempted to find solutions
+      with RL and deep methods to have the robots learn in whichever settings they
+      get placed in.
+    team:
+    - email: raminrai@buffalo.edu
+      name: Ramin Raihan
+    - email: koppulay@buffalo.edu
+      name: Saandeepa Gopal Koppula Yeddula
+    title: Robot Simulators
+- code: 'CSE 446: Reinforcement Learning'
+  projects:
+  - description: Type-1 diabetes patients agents have to have to estimate the carbohydrates
+      in each meal in order to calculate the insulin dosages. Carbohydrate estimates
+      are difficult to calculate. Carbohydrate amount depends on food, ingredients,
+      and serving sizes of each item. Children in particular often lack the skills
+      to do this reliably. The standard clinical method, basal-bolus (BB) controller,
+      heavily depends on these estimates and fails to give accurate insulin dosages
+      when estimates are wrong. If unattended, these may lead to life threatening
+      high or low sugar levels. We designed a reinforcement learning agent that outperforms
+      BB controller in children when the carbohydrate inputs are noisy.
+    team:
+    - email: hetpatel@buffalo.edu
+      name: Het Patel
+    - email: sgoyal3@buffalo.edu
+      name: Shambhavi Goyal
+    - email: iramrayk@buffalo.edu
+      name: Ishita Ramrayka
+    title: Insulin Dosage Agent for Type-1 Diabetes Patients
+- code: "CSE 4/546 Reinforcement Learning \u2013 Final Project"
+  projects:
+  - description: A home battery with rooftop solar can save money by storing cheap
+      or free energy and using it when electricity is expensive, but deciding when
+      to charge is a hard sequential decision. I built a battery simulator from real
+      public data (NYISO electricity prices, NREL household demand and solar for Buffalo,
+      summer 2018) and trained reinforcement learning agents to control the battery
+      every hour. On 14 days the agents never saw, my Deep Q-Network (DQN) cut the
+      daily electricity cost by 41% compared with no battery and beat a price-threshold
+      rule, Q-learning and SARSA, reaching 64% of the best possible saving. With a
+      peak-usage penalty, it also cut peak grid use by about half at almost the same
+      cost.
+    team:
+    - email: svaddi3@buffalo.edu
+      name: Sri Lakshmi Vaddi
+    title: Smart Home Battery Energy Management with Deep RL Using Real Electricity
+      Prices
+- code: 'CSE-546: '
+  projects:
+  - description: 'Safe & Swift uses multi-agent reinforcement learning to control
+      the 4 traffic signals on downtown Main Street, Buffalo (Tupper, Chippewa, Huron,
+      Mohawk), where cars, pedestrians and NFTA Metro Rail trains all share the same
+      signals.
+
+      Each signal is one agent that sees its own queues, waiting pedestrians, approaching
+      trains and its neighbors'' state, and is rewarded for cutting car, pedestrian
+      and train delay while avoiding unsafe phase changes.
+
+      The simulation is built in SUMO from real data: the November 2026 OpenStreetMap
+      map, City of Buffalo traffic counts, and NFTA''s official Metro Rail timetable,
+      with the corridor ending at Mohawk St because of the current Main Street construction.'
+    team:
+    - email: jpally@buffalo.edu
+      name: Jeevan Ankith Pally
+    - email: nduvvuru@buffalo.edu
+      name: Nishith Reddy Duvvuru
+    - email: deepeshc@buffalo.edu
+      name: Deepesh C
+    title: Safe and Swift
+- code: CSE 510
+  projects:
+  - description: Afterdeploy is an AI agent that tests an Android app the way a QA
+      tester would. It opens the app on a phone, taps through real user journeys like
+      signing in and checking out, and saves each journey as a small repeatable recipe
+      with a screenshot of every step. This saved set is the baseline. When the app
+      changes, the agent walks the same journeys on the new build and compares each
+      screen to the baseline, so a screen that quietly broke gets caught. Proposed
+      baseline changes are sent to Telegram, and the baseline only moves after a human
+      approves.
+    team:
+    - email: sbhasin3@buffalo.edu
+      name: Sakshi Bhasin
+    - email: shivdh@buffalo.edu
+      name: Shivam Dhuria
+    - email: ss649@buffalo.edu
+      name: Shreyas Sridhar
+    title: AfterDeploy
+- code: CSE 799 Supervised Research
+  projects:
+  - description: Clinical Research Text Simplification
+    team:
+    - email: kundansa@buffalo.edu
+      name: Kundan Nanubala
+    title: UB IADEAS CLEAR
+- code: CSE587 DATA INTENSIVE COMPUTING
+  projects:
+  - description: VisionSafe analyzes how vehicle object interactions change over time
+      in 1.17 million nuScenes annotations. A browser app helps autonomous vehicle
+      engineers filter driving data and decide which scenes need deeper safety review.
+    team:
+    - email: ujwalara@buffalo.edu
+      name: ujwala raja sri patibandla
+    - email: kvalleti@buffalo.edu
+      name: karthikeya Reddy valleti
+    - email: abadri@buffalo.edu
+      name: anushka badri
+    title: DevSphere
+- code: CSE 4/546
+  projects:
+  - description: An autonomous orbital dynamics scenario based off of Deep Reinforcement
+      Learning concepts. The AI agents learn to track and approach a target object
+      in orbit around the simulated Earth, adjusting the tracking satellite over time.
+    team:
+    - email: aidenfer@buffalo.edu
+      name: Aiden Ferguson
+    title: Autonomous Orbital Dynamics
+- code: Private benchmarks for models
+  projects:
+  - description: 'This is a maths/TCS problem that goes beyond human''s ability. The
+      unpublished problem must stay undercover and can only be shared offline in real
+      life. The problem is yet to be confirmed being comprised on GPT Astra. '
+    team:
+    - email: chenxu@buffalo.edu
+      name: Chen Xu
+    title: The Matrix Filling Game
 
