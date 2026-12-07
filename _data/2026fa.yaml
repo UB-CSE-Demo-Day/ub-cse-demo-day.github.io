@@ -74,8 +74,104 @@
     - email: nitinsur@buffalo.edu
       name: Nitin Suresh Kumar
     title: Draupnir
+- code: CSE 321
+  projects:
+  - description: Smart Room Monitoring
+    team:
+    - email: arlenkar@buffalo.edu
+      name: Arlen Karuli
+    - email: longcao@buffalo.edu
+      name: Long Cao
+    title: Arlen and Long
+  - description: A set of anti-theft sensors to simulate modern and future car protection.
+    team:
+    - email: dparames@buffalo.edu
+      name: Dhanwanth Parameswar
+    - email: iubani@buffalo.edu
+      name: Ike Ubani
+    title: Car Theft Sensors
+  - description: This project is a simulation of a demand-driven traffic signal at
+      a two-road intersection. Instead of the traffic signals being based on fixed
+      timers, they respond to input created by a 2 vehicle detecting sensors (1 on
+      each road), and 2 buttons for pedestrians to request to cross (1 on each road).
+      The project is an embedded system ran off of the Tiva-C EK-TM4C1294XL microcontroller
+      board and assembled on a breadboard.
+    team:
+    - email: bolfano@buffalo.edu
+      name: Benjamin Olfano
+    title: Smart Traffic Intersection
+  - description: "The parking garage system uses sensors to keep track of how many\
+      \ cars have entered/parked in a model parking garage and relays the capacity\
+      \ to the entrance toll to display to outside drivers how many available spots\
+      \ are left. Sensors and LEDs are also used to tell other drivers if a spot is\
+      \ occupied or not, and notify parking garage attendants when a car has been\
+      \ parked for longer than their allotted time by setting off an alarm LED. We\
+      \ achieved this by starting a countdown timer when a car pulls into a spot and\
+      \ setting off alarm LEDs if the car hasn\u2019t left the spot at the end of\
+      \ the countdown."
+    team:
+    - email: ntoutoun@buffalo.edu
+      name: Nicholas Toutoundjian
+    - email: elmcmann@buffalo.edu
+      name: Evan McMann
+    title: RTOS-Based Smart Parking Garage System
+  - description: Autonomous RC car that navigates indoor hallways using a 2D LiDAR
+      sensor, implemented with C++ and RTOS on ESP32.
+    team:
+    - email: leowang@buffalo.edu
+      name: Leo
+    title: Autonomous RC Car
+  - description: "Automotive Intelligent PDM \nThe Future of Vehicle Power Distribution\n\
+      Replacing traditional automotive fuses and relays with intelligent, software-controlled\
+      \ power distribution. This embedded system combines solid-state switching, CAN\
+      \ bus communication, real-time current monitoring, and programmable circuit\
+      \ protection using an STM32 microcontroller and FreeRTOS. Designed with motorsport\
+      \ and performance vehicles in mind, the project aims to deliver a smarter, more\
+      \ reliable, and highly configurable approach to automotive electrical systems."
+    team:
+    - email: jabedfor@buffalo.edu
+      name: Joshua Bedford
+    title: Automotive Intelligent PDM
+  - description: 'FreeRTOS Color-Sorting Robotic Arm: A four-degree-of-freedom (4-DOF)
+      robotic arm that uses FreeRTOS to automatically pick up red, green, and blue
+      blocks and place them in their matching bins.'
+    team:
+    - email: manjarre@buffalo.edu
+      name: Jillian Manjarrez Guerrero
+    - email: jtlipsch@buffalo.edu
+      name: Jake Lipschitz
+    title: Jake&Jill
+- code: 'CSE 321 '
+  projects:
+  - description: 'it is a smart glove that measures your pressure '
+    team:
+    - email: vanshaja@buffalo.edu
+      name: Vanshaj Arora
+    title: Smart Grip Glove
 - code: 'CSE 4/546: Reinforcement Learning'
   projects:
+  - description: An autonomous orbital dynamics scenario based off of Deep Reinforcement
+      Learning concepts. The AI agents learn to track and approach a target object
+      in orbit around the simulated Earth, adjusting the tracking satellite over time.
+    team:
+    - email: aidenfer@buffalo.edu
+      name: Aiden Ferguson
+    title: Autonomous Orbital Dynamics
+  - description: A home battery with rooftop solar can save money by storing cheap
+      or free energy and using it when electricity is expensive, but deciding when
+      to charge is a hard sequential decision. I built a battery simulator from real
+      public data (NYISO electricity prices, NREL household demand and solar for Buffalo,
+      summer 2018) and trained reinforcement learning agents to control the battery
+      every hour. On 14 days the agents never saw, my Deep Q-Network (DQN) cut the
+      daily electricity cost by 41% compared with no battery and beat a price-threshold
+      rule, Q-learning and SARSA, reaching 64% of the best possible saving. With a
+      peak-usage penalty, it also cut peak grid use by about half at almost the same
+      cost.
+    team:
+    - email: svaddi3@buffalo.edu
+      name: Sri Lakshmi Vaddi
+    title: Smart Home Battery Energy Management with Deep RL Using Real Electricity
+      Prices
   - description: 'Fewer tests, similar outcomes: an AI that learns when to treat and
       when to check.
 
@@ -121,6 +217,97 @@
       name: Dilip Nallamasa
     title: 'QuickCare-RL: Emergency Department Resource Scheduling with Reinforcement
       Learning (Team 24)'
+  - description: Type-1 diabetes patients agents have to have to estimate the carbohydrates
+      in each meal in order to calculate the insulin dosages. Carbohydrate estimates
+      are difficult to calculate. Carbohydrate amount depends on food, ingredients,
+      and serving sizes of each item. Children in particular often lack the skills
+      to do this reliably. The standard clinical method, basal-bolus (BB) controller,
+      heavily depends on these estimates and fails to give accurate insulin dosages
+      when estimates are wrong. If unattended, these may lead to life threatening
+      high or low sugar levels. We designed a reinforcement learning agent that outperforms
+      BB controller in children when the carbohydrate inputs are noisy.
+    team:
+    - email: hetpatel@buffalo.edu
+      name: Het Patel
+    - email: sgoyal3@buffalo.edu
+      name: Shambhavi Goyal
+    - email: iramrayk@buffalo.edu
+      name: Ishita Ramrayka
+    title: Insulin Dosage Agent for Type-1 Diabetes Patients
+  - description: A Qwen3-4B tutor trained with SFT and GRPO to guide simulated students
+      to the answer, and penalized whenever it gives the answer away.
+    team:
+    - email: shivamdh@buffalo.edu
+      name: Shivam Dhuria
+    title: 'Ask, Don''t Tell: RL for Socratic Math Tutoring'
+  - description: A reinforcement-learning adversary that discovers fair, avoidable
+      failures of an autonomous-vehicle driving policy at a motorway merge, finding
+      about 60 times more valid failures than random scenario generation under the
+      same simulation budget.
+    team:
+    - email: jadenpea@buffalo.edu
+      name: Jaden Peacock
+    title: Coverage-Guided Adversarial RL for AV Safety Testing
+  - description: QBUF is a custom multi-agent reinforcement learning simulation of
+      gate deicing operations at Buffalo Niagara International Airport built on real
+      flight, weather, and FAA holdover data accumulated over three winter seasons
+      (2023-2026). We compare tabular Q-Learning, Independent Double Deep Q-Learning
+      (DDQN), and QMIX against First-Come-First-Served and Shortest Slack Time First
+      baselines. We learned that these models outperformed the heuristics under fixed
+      "simple" conditions but fell behind as conditions, like flight load, became
+      more complex. Our experiment shows that while RL can adapt in simplified regimes,
+      rewarding parameters like active service and avoiding events like excessive
+      idling are crucial to handling deicing operations.
+    team:
+    - email: ohanahma@buffalo.edu
+      name: Ohan Ahmad
+    - email: ariaorni@buffalo.edu
+      name: Aria Orni
+    title: 'QBUF: Value-Based Multi-Agent Deicing Dispatch at BUF'
+  - description: 'The Buffalo-Niagara International Airport (BUF) currently handles
+      its deicing operations by having crews travel to boarding gates prior to runway
+      release. However, many medium-to-large airports like BUF use a more centralized
+      approach, where after boarding, planes travel to deicing pads to be treated.
+      In 2009, such a solution was proposed at BUF, but rejected by its airlines due
+      to scheduling concerns. Thus, using a custom, data-backed, Multi Agent Reinforcement
+      Learning (MARL) environment navigated by Multi-Agent Proximal Policy Optimization-learned
+      agents, DeiceBUF asks (and answers) the question: What did that rejection of
+      centralization cost, and can learned coordination at the gates win it back? '
+    team:
+    - email: emiliegr@buffalo.edu
+      name: Emilie Griffin
+    title: 'DeiceBUF (Multi-Agent RL for BUF Airport Deicing: Gates vs. Central Pads)'
+  - description: We study two robots in a reinforcement learning environment, sharing
+      rewards and requiring to pickup and dropoff packages while passing through narrow
+      aisle gaps and shelves. We built our own environment and attempted to find solutions
+      with RL and deep methods to have the robots learn in whichever settings they
+      get placed in.
+    team:
+    - email: raminrai@buffalo.edu
+      name: Ramin Raihan
+    - email: koppulay@buffalo.edu
+      name: Saandeepa Gopal Koppula Yeddula
+    title: Robot Simulators
+  - description: 'Safe & Swift uses multi-agent reinforcement learning to control
+      the 4 traffic signals on downtown Main Street, Buffalo (Tupper, Chippewa, Huron,
+      Mohawk), where cars, pedestrians and NFTA Metro Rail trains all share the same
+      signals.
+
+      Each signal is one agent that sees its own queues, waiting pedestrians, approaching
+      trains and its neighbors'' state, and is rewarded for cutting car, pedestrian
+      and train delay while avoiding unsafe phase changes.
+
+      The simulation is built in SUMO from real data: the November 2026 OpenStreetMap
+      map, City of Buffalo traffic counts, and NFTA''s official Metro Rail timetable,
+      with the corridor ending at Mohawk St because of the current Main Street construction.'
+    team:
+    - email: jpally@buffalo.edu
+      name: Jeevan Ankith Pally
+    - email: nduvvuru@buffalo.edu
+      name: Nishith Reddy Duvvuru
+    - email: deepeshc@buffalo.edu
+      name: Deepesh C
+    title: Safe and Swift
 - code: 'CSE 420 : Game Design'
   projects:
   - description: A 2D/3D(isometric) puzzle game where you solve puzzles using a perspective
@@ -471,7 +658,60 @@
     - email: Fay@buffalo.edu
       name: Rowan Sayers
     title: Slushie
-- code: CSE 510
+- code: 'CSE 468/568: Robotics Algorithms'
+  projects:
+  - description: 'Each team develops an autonomy stack to race their car in a virtual
+      track as the final assignment in the class. The teams compete in a simulation
+      environment and the competition will be demoed on demo day. '
+    team:
+    - email: kdantu@buffalo.edu
+      name: Karthik
+    - email: sugheert@buffalo.edu
+      name: Sugheerth
+    - email: shekoufe@buffalo.edu
+      name: Shekoufeh
+    title: CSE 468/568 - Final assignment
+- code: 'CSE 487: Data Intensive Computing'
+  projects:
+  - description: 'Who Waits Longer in Buffalo? is a data science project that explores
+      whether Buffalo residents get the same speed of service when they report problems
+      through 311, like potholes, missed trash pickups, and housing violations. Using
+      the City of Buffalo''s public 311 data available, we compare response times
+      across neighborhoods and council districts to see who waits the longest and
+      why. '
+    team:
+    - email: jaydajoh@buffalo.edu
+      name: Jayda Johnson
+    - email: mkasina@buffalo.edu
+      name: Meena Kasina
+    - email: jchu24@buffalo.edu
+      name: Josh Hu
+    title: CTRL- Freaks
+- code: 'CSE 487: Data Intensive Computing '
+  projects:
+  - description: 'AI Exposure and Career Outcomes Across U.S. College Programs
+
+
+      We analyzed 218,368 records linking U.S. college programs to occupations to
+      understand how AI exposure relates to median wages, projected employment growth,
+      and annual job openings. We used Pandas and Scikit-learn to explore the data
+      and built a reproducible workflow with Apache Spark on Databricks. The workflow
+      organized raw, cleaned, and analysis-ready data into Bronze, Silver, and Gold
+      Delta tables. We used Spark MLlib to reimplement selected models and compared
+      them with our earlier results using consistent data splits and evaluation metrics
+      where possible. Our analysis identified 20 highly AI-exposed occupations, including
+      software developers and data scientists, that also had high wages and strong
+      projected growth. Technology use, education requirements, and field of study
+      were stronger predictors of career outcomes than AI exposure alone.'
+    team:
+    - email: vikramda@buffalo.edu
+      name: Vikram Velankar
+    - email: smali22@buffalo.edu
+      name: Shubham Mali
+    - email: sganivad@buffalo.edu
+      name: Shashank Ganivada
+    title: MugenDB
+- code: 'CSE 510: Agentic AI Engineering'
   projects:
   - description: Afterdeploy is an AI agent that tests an Android app the way a QA
       tester would. It opens the app on a phone, taps through real user journeys like
@@ -489,8 +729,6 @@
     - email: ss649@buffalo.edu
       name: Shreyas Sridhar
     title: AfterDeploy
-- code: 'CSE 510: Agentic AI Engineering'
-  projects:
   - description: Github to Issue PR system
     team:
     - email: akashjag@buffalo.edu
@@ -498,14 +736,20 @@
     - email: sjain43@buffalo.edu
       name: Sheetal Jain
     title: MergeWright
-- code: CSE 546
+- code: CSE 560
   projects:
-  - description: A Qwen3-4B tutor trained with SFT and GRPO to guide simulated students
-      to the answer, and penalized whenever it gives the answer away.
+  - description: HireSight is a relational database built on the LinkedIn Job Postings
+      (2023-24) dataset from Kaggle. We cleaned the raw files with Python, picked
+      5,000 postings and their 2,586 companies, and designed a 13-table schema in
+      BCNF with keys, constraints and ON DELETE rules. It answers questions like which
+      skills are in demand in each industry, what a job title pays in a given state,
+      and which companies are hiring the most.
     team:
-    - email: shivamdh@buffalo.edu
-      name: Shivam Dhuria
-    title: 'Ask, Don''t Tell: RL for Socratic Math Tutoring'
+    - email: sjain43@buffalo.edu
+      name: Sheetal Jain
+    - email: sbhasin@buffalo.edu
+      name: Sakshi Bhasin
+    title: HireSight
 - code: 'CSE 611: Master''s Capstone Project'
   projects:
   - description: 'Mazerunner is a language learning game we built for the CaLiCo Lab
@@ -575,28 +819,24 @@
     - email: apascare@buffalo.edu
       name: Antonio Pascarella
     title: JINA
-- code: 'CSE-546: '
+- code: CSE 799 Supervised Research
   projects:
-  - description: 'Safe & Swift uses multi-agent reinforcement learning to control
-      the 4 traffic signals on downtown Main Street, Buffalo (Tupper, Chippewa, Huron,
-      Mohawk), where cars, pedestrians and NFTA Metro Rail trains all share the same
-      signals.
-
-      Each signal is one agent that sees its own queues, waiting pedestrians, approaching
-      trains and its neighbors'' state, and is rewarded for cutting car, pedestrian
-      and train delay while avoiding unsafe phase changes.
-
-      The simulation is built in SUMO from real data: the November 2026 OpenStreetMap
-      map, City of Buffalo traffic counts, and NFTA''s official Metro Rail timetable,
-      with the corridor ending at Mohawk St because of the current Main Street construction.'
+  - description: Clinical Research Text Simplification
     team:
-    - email: jpally@buffalo.edu
-      name: Jeevan Ankith Pally
-    - email: nduvvuru@buffalo.edu
-      name: Nishith Reddy Duvvuru
-    - email: deepeshc@buffalo.edu
-      name: Deepesh C
-    title: Safe and Swift
+    - email: kundansa@buffalo.edu
+      name: Kundan Nanubala
+    title: UB IADEAS CLEAR
+- code: 'CSE 799: Supervised Research'
+  projects:
+  - description: "Seeks to assess how Conversational Topical Contingency\u2014whether\
+      \ a child\u2019s utterance stays semantically aligned with the clinician's preceding\
+      \ prompt \u2014 can be used as a proxy for joint attention when extracted solely\
+      \ from speech transcripts. Involves a multi-stage pipeline built with Nvidia\
+      \ NeMo (Parakeet + Nemotron-3), TitaNet, and the BullsAI LLM. "
+    team:
+    - email: sjoshi25@buffalo.edu
+      name: Shivam
+    title: ' Inferring Joint Attention from Speech in Child-SLP Therapy'
 - code: CSE587 DATA INTENSIVE COMPUTING
   projects:
   - description: VisionSafe analyzes how vehicle object interactions change over time
@@ -820,261 +1060,6 @@
     - email: ms572@buffalo.edu
       name: Muhammad Affan
     title: Landing Ready
-- code: 'CSE 487: Data Intensive Computing'
-  projects:
-  - description: 'Who Waits Longer in Buffalo? is a data science project that explores
-      whether Buffalo residents get the same speed of service when they report problems
-      through 311, like potholes, missed trash pickups, and housing violations. Using
-      the City of Buffalo''s public 311 data available, we compare response times
-      across neighborhoods and council districts to see who waits the longest and
-      why. '
-    team:
-    - email: jaydajoh@buffalo.edu
-      name: Jayda Johnson
-    - email: mkasina@buffalo.edu
-      name: Meena Kasina
-    - email: jchu24@buffalo.edu
-      name: Josh Hu
-    title: CTRL- Freaks
-- code: 'CSE321 Embedded Systems '
-  projects:
-  - description: "Automotive Intelligent PDM \nThe Future of Vehicle Power Distribution\n\
-      Replacing traditional automotive fuses and relays with intelligent, software-controlled\
-      \ power distribution. This embedded system combines solid-state switching, CAN\
-      \ bus communication, real-time current monitoring, and programmable circuit\
-      \ protection using an STM32 microcontroller and FreeRTOS. Designed with motorsport\
-      \ and performance vehicles in mind, the project aims to deliver a smarter, more\
-      \ reliable, and highly configurable approach to automotive electrical systems."
-    team:
-    - email: jabedfor@buffalo.edu
-      name: Joshua Bedford
-    title: Automotive Intelligent PDM
-- code: 'CSE 321: Realtime Embedded Systems'
-  projects:
-  - description: "The parking garage system uses sensors to keep track of how many\
-      \ cars have entered/parked in a model parking garage and relays the capacity\
-      \ to the entrance toll to display to outside drivers how many available spots\
-      \ are left. Sensors and LEDs are also used to tell other drivers if a spot is\
-      \ occupied or not, and notify parking garage attendants when a car has been\
-      \ parked for longer than their allotted time by setting off an alarm LED. We\
-      \ achieved this by starting a countdown timer when a car pulls into a spot and\
-      \ setting off alarm LEDs if the car hasn\u2019t left the spot at the end of\
-      \ the countdown."
-    team:
-    - email: ntoutoun@buffalo.edu
-      name: Nicholas Toutoundjian
-    - email: elmcmann@buffalo.edu
-      name: Evan McMann
-    title: RTOS-Based Smart Parking Garage System
-- code: CSE 321
-  projects:
-  - description: Smart Room Monitoring
-    team:
-    - email: arlenkar@buffalo.edu
-      name: Arlen Karuli
-    - email: longcao@buffalo.edu
-      name: Long Cao
-    title: Arlen and Long
-  - description: A set of anti-theft sensors to simulate modern and future car protection.
-    team:
-    - email: dparames@buffalo.edu
-      name: Dhanwanth Parameswar
-    - email: iubani@buffalo.edu
-      name: Ike Ubani
-    title: Car Theft Sensors
-- code: 'CSE 468/568: Robotics Algorithms'
-  projects:
-  - description: 'Each team develops an autonomy stack to race their car in a virtual
-      track as the final assignment in the class. The teams compete in a simulation
-      environment and the competition will be demoed on demo day. '
-    team:
-    - email: kdantu@buffalo.edu
-      name: Karthik
-    - email: sugheert@buffalo.edu
-      name: Sugheerth
-    - email: shekoufe@buffalo.edu
-      name: Shekoufeh
-    title: CSE 468/568 - Final assignment
-- code: CSE321
-  projects:
-  - description: Autonomous RC car that navigates indoor hallways using a 2D LiDAR
-      sensor, implemented with C++ and RTOS on ESP32.
-    team:
-    - email: leowang@buffalo.edu
-      name: Leo
-    title: Autonomous RC Car
-- code: CSE321-Realtime Embedded systems
-  projects:
-  - description: 'FreeRTOS Color-Sorting Robotic Arm: A four-degree-of-freedom (4-DOF)
-      robotic arm that uses FreeRTOS to automatically pick up red, green, and blue
-      blocks and place them in their matching bins.'
-    team:
-    - email: manjarre@buffalo.edu
-      name: Jillian Manjarrez Guerrero
-    - email: jtlipsch@buffalo.edu
-      name: Jake Lipschitz
-    title: Jake&Jill
-- code: 'CSE 321: Real-Time and Embedded Operating Systems'
-  projects:
-  - description: This project is a simulation of a demand-driven traffic signal at
-      a two-road intersection. Instead of the traffic signals being based on fixed
-      timers, they respond to input created by a 2 vehicle detecting sensors (1 on
-      each road), and 2 buttons for pedestrians to request to cross (1 on each road).
-      The project is an embedded system ran off of the Tiva-C EK-TM4C1294XL microcontroller
-      board and assembled on a breadboard.
-    team:
-    - email: bolfano@buffalo.edu
-      name: Benjamin Olfano
-    title: Smart Traffic Intersection
-- code: 'CSE 321 '
-  projects:
-  - description: 'it is a smart glove that measures your pressure '
-    team:
-    - email: vanshaja@buffalo.edu
-      name: Vanshaj Arora
-    title: Smart Grip Glove
-- code: CSE 4/546
-  projects:
-  - description: An autonomous orbital dynamics scenario based off of Deep Reinforcement
-      Learning concepts. The AI agents learn to track and approach a target object
-      in orbit around the simulated Earth, adjusting the tracking satellite over time.
-    team:
-    - email: aidenfer@buffalo.edu
-      name: Aiden Ferguson
-    title: Autonomous Orbital Dynamics
-- code: "CSE 4/546 Reinforcement Learning \u2013 Final Project"
-  projects:
-  - description: A home battery with rooftop solar can save money by storing cheap
-      or free energy and using it when electricity is expensive, but deciding when
-      to charge is a hard sequential decision. I built a battery simulator from real
-      public data (NYISO electricity prices, NREL household demand and solar for Buffalo,
-      summer 2018) and trained reinforcement learning agents to control the battery
-      every hour. On 14 days the agents never saw, my Deep Q-Network (DQN) cut the
-      daily electricity cost by 41% compared with no battery and beat a price-threshold
-      rule, Q-learning and SARSA, reaching 64% of the best possible saving. With a
-      peak-usage penalty, it also cut peak grid use by about half at almost the same
-      cost.
-    team:
-    - email: svaddi3@buffalo.edu
-      name: Sri Lakshmi Vaddi
-    title: Smart Home Battery Energy Management with Deep RL Using Real Electricity
-      Prices
-- code: 'CSE 446: Reinforcement Learning'
-  projects:
-  - description: Type-1 diabetes patients agents have to have to estimate the carbohydrates
-      in each meal in order to calculate the insulin dosages. Carbohydrate estimates
-      are difficult to calculate. Carbohydrate amount depends on food, ingredients,
-      and serving sizes of each item. Children in particular often lack the skills
-      to do this reliably. The standard clinical method, basal-bolus (BB) controller,
-      heavily depends on these estimates and fails to give accurate insulin dosages
-      when estimates are wrong. If unattended, these may lead to life threatening
-      high or low sugar levels. We designed a reinforcement learning agent that outperforms
-      BB controller in children when the carbohydrate inputs are noisy.
-    team:
-    - email: hetpatel@buffalo.edu
-      name: Het Patel
-    - email: sgoyal3@buffalo.edu
-      name: Shambhavi Goyal
-    - email: iramrayk@buffalo.edu
-      name: Ishita Ramrayka
-    title: Insulin Dosage Agent for Type-1 Diabetes Patients
-- code: 'CSE 487: Data Intensive Computing '
-  projects:
-  - description: 'AI Exposure and Career Outcomes Across U.S. College Programs
-
-
-      We analyzed 218,368 records linking U.S. college programs to occupations to
-      understand how AI exposure relates to median wages, projected employment growth,
-      and annual job openings. We used Pandas and Scikit-learn to explore the data
-      and built a reproducible workflow with Apache Spark on Databricks. The workflow
-      organized raw, cleaned, and analysis-ready data into Bronze, Silver, and Gold
-      Delta tables. We used Spark MLlib to reimplement selected models and compared
-      them with our earlier results using consistent data splits and evaluation metrics
-      where possible. Our analysis identified 20 highly AI-exposed occupations, including
-      software developers and data scientists, that also had high wages and strong
-      projected growth. Technology use, education requirements, and field of study
-      were stronger predictors of career outcomes than AI exposure alone.'
-    team:
-    - email: vikramda@buffalo.edu
-      name: Vikram Velankar
-    - email: smali22@buffalo.edu
-      name: Shubham Mali
-    - email: sganivad@buffalo.edu
-      name: Shashank Ganivada
-    title: MugenDB
-- code: CSE 546 - Reinforcement learning
-  projects:
-  - description: A reinforcement-learning adversary that discovers fair, avoidable
-      failures of an autonomous-vehicle driving policy at a motorway merge, finding
-      about 60 times more valid failures than random scenario generation under the
-      same simulation budget.
-    team:
-    - email: jadenpea@buffalo.edu
-      name: Jaden Peacock
-    title: Coverage-Guided Adversarial RL for AV Safety Testing
-- code: 'CSE 546: Reinforcement Learning'
-  projects:
-  - description: QBUF is a custom multi-agent reinforcement learning simulation of
-      gate deicing operations at Buffalo Niagara International Airport built on real
-      flight, weather, and FAA holdover data accumulated over three winter seasons
-      (2023-2026). We compare tabular Q-Learning, Independent Double Deep Q-Learning
-      (DDQN), and QMIX against First-Come-First-Served and Shortest Slack Time First
-      baselines. We learned that these models outperformed the heuristics under fixed
-      "simple" conditions but fell behind as conditions, like flight load, became
-      more complex. Our experiment shows that while RL can adapt in simplified regimes,
-      rewarding parameters like active service and avoiding events like excessive
-      idling are crucial to handling deicing operations.
-    team:
-    - email: ohanahma@buffalo.edu
-      name: Ohan Ahmad
-    - email: ariaorni@buffalo.edu
-      name: Aria Orni
-    title: 'QBUF: Value-Based Multi-Agent Deicing Dispatch at BUF'
-  - description: 'The Buffalo-Niagara International Airport (BUF) currently handles
-      its deicing operations by having crews travel to boarding gates prior to runway
-      release. However, many medium-to-large airports like BUF use a more centralized
-      approach, where after boarding, planes travel to deicing pads to be treated.
-      In 2009, such a solution was proposed at BUF, but rejected by its airlines due
-      to scheduling concerns. Thus, using a custom, data-backed, Multi Agent Reinforcement
-      Learning (MARL) environment navigated by Multi-Agent Proximal Policy Optimization-learned
-      agents, DeiceBUF asks (and answers) the question: What did that rejection of
-      centralization cost, and can learned coordination at the gates win it back? '
-    team:
-    - email: emiliegr@buffalo.edu
-      name: Emilie Griffin
-    title: 'DeiceBUF (Multi-Agent RL for BUF Airport Deicing: Gates vs. Central Pads)'
-  - description: We study two robots in a reinforcement learning environment, sharing
-      rewards and requiring to pickup and dropoff packages while passing through narrow
-      aisle gaps and shelves. We built our own environment and attempted to find solutions
-      with RL and deep methods to have the robots learn in whichever settings they
-      get placed in.
-    team:
-    - email: raminrai@buffalo.edu
-      name: Ramin Raihan
-    - email: koppulay@buffalo.edu
-      name: Saandeepa Gopal Koppula Yeddula
-    title: Robot Simulators
-- code: CSE 560
-  projects:
-  - description: HireSight is a relational database built on the LinkedIn Job Postings
-      (2023-24) dataset from Kaggle. We cleaned the raw files with Python, picked
-      5,000 postings and their 2,586 companies, and designed a 13-table schema in
-      BCNF with keys, constraints and ON DELETE rules. It answers questions like which
-      skills are in demand in each industry, what a job title pays in a given state,
-      and which companies are hiring the most.
-    team:
-    - email: sjain43@buffalo.edu
-      name: Sheetal Jain
-    - email: sbhasin@buffalo.edu
-      name: Sakshi Bhasin
-    title: HireSight
-- code: CSE 799 Supervised Research
-  projects:
-  - description: Clinical Research Text Simplification
-    team:
-    - email: kundansa@buffalo.edu
-      name: Kundan Nanubala
-    title: UB IADEAS CLEAR
 - code: Private benchmarks for models
   projects:
   - description: 'This is a maths/TCS problem that goes beyond human''s ability. The
@@ -1084,15 +1069,4 @@
     - email: chenxu@buffalo.edu
       name: Chen Xu
     title: The Matrix Filling Game
-- code: 'CSE 799: Supervised Research'
-  projects:
-  - description: "Seeks to assess how Conversational Topical Contingency\u2014whether\
-      \ a child\u2019s utterance stays semantically aligned with the clinician's preceding\
-      \ prompt \u2014 can be used as a proxy for joint attention when extracted solely\
-      \ from speech transcripts. Involves a multi-stage pipeline built with Nvidia\
-      \ NeMo (Parakeet + Nemotron-3), TitaNet, and the BullsAI LLM. "
-    team:
-    - email: sjoshi25@buffalo.edu
-      name: Shivam
-    title: ' Inferring Joint Attention from Speech in Child-SLP Therapy'
 
