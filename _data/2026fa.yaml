@@ -539,6 +539,8 @@
       name: Dharmi Khadela
     - email: aestoltm@buffalo.edu
       name: Andrew Stoltman
+    - email: jfurdzik@buffalo.edu
+      name: Jennifer Furdzik
     title: Niagara Air and Space Museum Quest
   - description: Safety Knights App
     team:
@@ -818,6 +820,119 @@
     - email: ms572@buffalo.edu
       name: Muhammad Affan
     title: Landing Ready
+- code: 'CSE 487: Data Intensive Computing'
+  projects:
+  - description: 'Who Waits Longer in Buffalo? is a data science project that explores
+      whether Buffalo residents get the same speed of service when they report problems
+      through 311, like potholes, missed trash pickups, and housing violations. Using
+      the City of Buffalo''s public 311 data available, we compare response times
+      across neighborhoods and council districts to see who waits the longest and
+      why. '
+    team:
+    - email: jaydajoh@buffalo.edu
+      name: Jayda Johnson
+    - email: mkasina@buffalo.edu
+      name: Meena Kasina
+    - email: jchu24@buffalo.edu
+      name: Josh Hu
+    title: CTRL- Freaks
+- code: 'CSE321 Embedded Systems '
+  projects:
+  - description: "Automotive Intelligent PDM \nThe Future of Vehicle Power Distribution\n\
+      Replacing traditional automotive fuses and relays with intelligent, software-controlled\
+      \ power distribution. This embedded system combines solid-state switching, CAN\
+      \ bus communication, real-time current monitoring, and programmable circuit\
+      \ protection using an STM32 microcontroller and FreeRTOS. Designed with motorsport\
+      \ and performance vehicles in mind, the project aims to deliver a smarter, more\
+      \ reliable, and highly configurable approach to automotive electrical systems."
+    team:
+    - email: jabedfor@buffalo.edu
+      name: Joshua Bedford
+    title: Automotive Intelligent PDM
+- code: 'CSE 321: Realtime Embedded Systems'
+  projects:
+  - description: "The parking garage system uses sensors to keep track of how many\
+      \ cars have entered/parked in a model parking garage and relays the capacity\
+      \ to the entrance toll to display to outside drivers how many available spots\
+      \ are left. Sensors and LEDs are also used to tell other drivers if a spot is\
+      \ occupied or not, and notify parking garage attendants when a car has been\
+      \ parked for longer than their allotted time by setting off an alarm LED. We\
+      \ achieved this by starting a countdown timer when a car pulls into a spot and\
+      \ setting off alarm LEDs if the car hasn\u2019t left the spot at the end of\
+      \ the countdown."
+    team:
+    - email: ntoutoun@buffalo.edu
+      name: Nicholas Toutoundjian
+    - email: elmcmann@buffalo.edu
+      name: Evan McMann
+    title: RTOS-Based Smart Parking Garage System
+- code: CSE 321
+  projects:
+  - description: Smart Room Monitoring
+    team:
+    - email: arlenkar@buffalo.edu
+      name: Arlen Karuli
+    - email: longcao@buffalo.edu
+      name: Long Cao
+    title: Arlen and Long
+  - description: A set of anti-theft sensors to simulate modern and future car protection.
+    team:
+    - email: dparames@buffalo.edu
+      name: Dhanwanth Parameswar
+    - email: iubani@buffalo.edu
+      name: Ike Ubani
+    title: Car Theft Sensors
+- code: 'CSE 468/568: Robotics Algorithms'
+  projects:
+  - description: 'Each team develops an autonomy stack to race their car in a virtual
+      track as the final assignment in the class. The teams compete in a simulation
+      environment and the competition will be demoed on demo day. '
+    team:
+    - email: kdantu@buffalo.edu
+      name: Karthik
+    - email: sugheert@buffalo.edu
+      name: Sugheerth
+    - email: shekoufe@buffalo.edu
+      name: Shekoufeh
+    title: CSE 468/568 - Final assignment
+- code: CSE321
+  projects:
+  - description: Autonomous RC car that navigates indoor hallways using a 2D LiDAR
+      sensor, implemented with C++ and RTOS on ESP32.
+    team:
+    - email: leowang@buffalo.edu
+      name: Leo
+    title: Autonomous RC Car
+- code: CSE321-Realtime Embedded systems
+  projects:
+  - description: 'FreeRTOS Color-Sorting Robotic Arm: A four-degree-of-freedom (4-DOF)
+      robotic arm that uses FreeRTOS to automatically pick up red, green, and blue
+      blocks and place them in their matching bins.'
+    team:
+    - email: manjarre@buffalo.edu
+      name: Jillian Manjarrez Guerrero
+    - email: jtlipsch@buffalo.edu
+      name: Jake Lipschitz
+    title: Jake&Jill
+- code: 'CSE 321: Real-Time and Embedded Operating Systems'
+  projects:
+  - description: This project is a simulation of a demand-driven traffic signal at
+      a two-road intersection. Instead of the traffic signals being based on fixed
+      timers, they respond to input created by a 2 vehicle detecting sensors (1 on
+      each road), and 2 buttons for pedestrians to request to cross (1 on each road).
+      The project is an embedded system ran off of the Tiva-C EK-TM4C1294XL microcontroller
+      board and assembled on a breadboard.
+    team:
+    - email: bolfano@buffalo.edu
+      name: Benjamin Olfano
+    title: Smart Traffic Intersection
+- code: 'CSE 321 '
+  projects:
+  - description: 'it is a smart glove that measures your pressure '
+    team:
+    - email: vanshaja@buffalo.edu
+      name: Vanshaj Arora
+    title: Smart Grip Glove
 - code: CSE 4/546
   projects:
   - description: An autonomous orbital dynamics scenario based off of Deep Reinforcement
@@ -969,22 +1084,6 @@
     - email: chenxu@buffalo.edu
       name: Chen Xu
     title: The Matrix Filling Game
-- code: 'CSE 487: Data Intensive Computing'
-  projects:
-  - description: 'Who Waits Longer in Buffalo? is a data science project that explores
-      whether Buffalo residents get the same speed of service when they report problems
-      through 311, like potholes, missed trash pickups, and housing violations. Using
-      the City of Buffalo''s public 311 data available, we compare response times
-      across neighborhoods and council districts to see who waits the longest and
-      why. '
-    team:
-    - email: jaydajoh@buffalo.edu
-      name: Jayda Johnson
-    - email: mkasina@buffalo.edu
-      name: Meena Kasina
-    - email: jchu24@buffalo.edu
-      name: Josh Hu
-    title: CTRL- Freaks
 - code: 'CSE 799: Supervised Research'
   projects:
   - description: "Seeks to assess how Conversational Topical Contingency\u2014whether\
@@ -996,94 +1095,4 @@
     - email: sjoshi25@buffalo.edu
       name: Shivam
     title: ' Inferring Joint Attention from Speech in Child-SLP Therapy'
-- code: 'CSE321 Embedded Systems '
-  projects:
-  - description: "Automotive Intelligent PDM \nThe Future of Vehicle Power Distribution\n\
-      Replacing traditional automotive fuses and relays with intelligent, software-controlled\
-      \ power distribution. This embedded system combines solid-state switching, CAN\
-      \ bus communication, real-time current monitoring, and programmable circuit\
-      \ protection using an STM32 microcontroller and FreeRTOS. Designed with motorsport\
-      \ and performance vehicles in mind, the project aims to deliver a smarter, more\
-      \ reliable, and highly configurable approach to automotive electrical systems."
-    team:
-    - email: jabedfor@buffalo.edu
-      name: Joshua Bedford
-    title: Automotive Intelligent PDM
-- code: 'CSE 321: Realtime Embedded Systems'
-  projects:
-  - description: "The parking garage system uses sensors to keep track of how many\
-      \ cars have entered/parked in a model parking garage and relays the capacity\
-      \ to the entrance toll to display to outside drivers how many available spots\
-      \ are left. Sensors and LEDs are also used to tell other drivers if a spot is\
-      \ occupied or not, and notify parking garage attendants when a car has been\
-      \ parked for longer than their allotted time by setting off an alarm LED. We\
-      \ achieved this by starting a countdown timer when a car pulls into a spot and\
-      \ setting off alarm LEDs if the car hasn\u2019t left the spot at the end of\
-      \ the countdown."
-    team:
-    - email: ntoutoun@buffalo.edu
-      name: Nicholas Toutoundjian
-    - email: elmcmann@buffalo.edu
-      name: Evan McMann
-    title: RTOS-Based Smart Parking Garage System
-- code: CSE 321
-  projects:
-  - description: Smart Room Monitoring
-    team:
-    - email: arlenkar@buffalo.edu
-      name: Arlen Karuli
-    - email: longcao@buffalo.edu
-      name: Long Cao
-    title: Arlen and Long
-  - description: A set of anti-theft sensors to simulate modern and future car protection.
-    team:
-    - email: dparames@buffalo.edu
-      name: Dhanwanth Parameswar
-    - email: iubani@buffalo.edu
-      name: Ike Ubani
-    title: Car Theft Sensors
-- code: 'CSE 468/568: Robotics Algorithms'
-  projects:
-  - description: 'Each team develops an autonomy stack to race their car in a virtual
-      track as the final assignment in the class. The teams compete in a simulation
-      environment and the competition will be demoed on demo day. '
-    team:
-    - email: kdantu@buffalo.edu
-      name: Karthik
-    - email: sugheert@buffalo.edu
-      name: Sugheerth
-    - email: shekoufe@buffalo.edu
-      name: Shekoufeh
-    title: CSE 468/568 - Final assignment
-- code: CSE321
-  projects:
-  - description: Autonomous RC car that navigates indoor hallways using a 2D LiDAR
-      sensor, implemented with C++ and RTOS on ESP32.
-    team:
-    - email: leowang@buffalo.edu
-      name: Leo
-    title: Autonomous RC Car
-- code: CSE321-Realtime Embedded systems
-  projects:
-  - description: 'FreeRTOS Color-Sorting Robotic Arm: A four-degree-of-freedom (4-DOF)
-      robotic arm that uses FreeRTOS to automatically pick up red, green, and blue
-      blocks and place them in their matching bins.'
-    team:
-    - email: manjarre@buffalo.edu
-      name: Jillian Manjarrez Guerrero
-    - email: jtlipsch@buffalo.edu
-      name: Jake Lipschitz
-    title: Jake&Jill
-- code: 'CSE 321: Real-Time and Embedded Operating Systems'
-  projects:
-  - description: This project is a simulation of a demand-driven traffic signal at
-      a two-road intersection. Instead of the traffic signals being based on fixed
-      timers, they respond to input created by a 2 vehicle detecting sensors (1 on
-      each road), and 2 buttons for pedestrians to request to cross (1 on each road).
-      The project is an embedded system ran off of the Tiva-C EK-TM4C1294XL microcontroller
-      board and assembled on a breadboard.
-    team:
-    - email: bolfano@buffalo.edu
-      name: Benjamin Olfano
-    title: Smart Traffic Intersection
 
